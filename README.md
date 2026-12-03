@@ -59,6 +59,14 @@ The site generates `llms.txt` files at build time for each locale:
 - `https://wildiney.com/en/llms.txt`
 - `https://wildiney.com/es/llms.txt`
 
+## License
+
+- **Source code:** [MIT](LICENSE).
+- **Content** (articles, case studies, site copy, images and personal brand): all rights reserved.
+- **Third-party** trademarks and client materials belong to their respective owners.
+
+See [LICENSE](LICENSE) for the exact scope.
+
 ## Contact
 
 - [wildiney.com](https://wildiney.com)

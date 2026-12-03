@@ -1,0 +1,53 @@
+This repository is dual-licensed: the source code is MIT licensed, and the
+content is not.
+
+SCOPE
+
+1. Content: all rights reserved
+
+   Copyright (c) 2022-2026 Wildiney Di Masi. All rights reserved.
+
+   The following are NOT covered by the MIT License below and may not be
+   copied, modified, distributed or reused without prior written permission:
+
+   - articles and case studies (content/)
+   - site copy and translations (messages/, and text written inline in files
+     under src/, including the portfolio pages)
+   - images and other media (public/images/, public/assets/,
+     public/favicon.svg, src/assets/)
+   - the author's name, logo and personal brand
+
+2. Third-party material
+
+   Trademarks, logos, screenshots and other materials belonging to clients,
+   employers or other third parties, including those shown in the case studies,
+   remain the property of their respective owners. No license to them is
+   granted here.
+
+3. Source code: MIT License
+
+   Everything else in this repository is licensed under the MIT License.
+
+--------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2022-2026 Wildiney Di Masi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR PERFORMANCE OF THE
+SOFTWARE.
