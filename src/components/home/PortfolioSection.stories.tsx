@@ -6,7 +6,7 @@ const projects = [
     num: '01',
     title: 'App Programa Bolsa Família',
     company: 'Globalweb Corp.',
-    description: 'Redesign completo de um app governamental com 14 milhões de usuários. Discovery, design system e entrega orientada por WCAG AA.',
+    description: 'Redesign completo do aplicativo do programa Bolsa Família, que atende mais de 18 milhões de famílias. Discovery, design system e entrega orientada por WCAG.',
     tags: ['Product Design', 'Design System', 'Acessibilidade'],
     href: '/portfolio/globalweb/bolsa-familia/',
   },

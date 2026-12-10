@@ -1,6 +1,6 @@
 ---
 title: "Aplicación Programa Bolsa Família"
-description: "Rediseño completo de la aplicación del Programa Bolsa Família, canal de autoservicio para más de 14 millones de familias, con foco en accesibilidad WCAG AA."
+description: "Rediseño completo de la aplicación del Programa Bolsa Família, canal de autoservicio para más de 18 millones de familias, con foco en accesibilidad WCAG."
 company: "Globalweb Corp."
 role: "Senior Product Designer"
 year: "2022–2025"
@@ -11,7 +11,7 @@ noindex: true
 
 ## Contexto
 
-Lideré el rediseño completo de la aplicación del Programa Bolsa Família, uno de los principales canales de autoatención entre el Gobierno Federal y más de 14 millones de familias beneficiarias en todo el país. La app permite a los usuarios hacer seguimiento del estado del beneficio, consultar calendarios de pago, rastrear la tarjeta y realizar acciones como bloqueo y desbloqueo. Antes del rediseño, la aplicación presentaba problemas de accesibilidad, navegación poco clara e interfaz desalineada con la identidad institucional del Ministerio de Desarrollo y Asistencia Social.
+Lideré el rediseño completo de la aplicación del Programa Bolsa Família, uno de los principales canales de autoatención entre el Gobierno Federal y más de 18 millones de familias beneficiarias en todo el país. La app permite a los usuarios hacer seguimiento del estado del beneficio, consultar calendarios de pago, rastrear la tarjeta y realizar acciones como bloqueo y desbloqueo. Antes del rediseño, la aplicación presentaba problemas de accesibilidad, navegación poco clara e interfaz desalineada con la identidad institucional del Ministerio de Desarrollo y Asistencia Social.
 
 Durante el mismo período, también trabajé en el proyecto de Open Finance para Caixa Econômica Federal, atendiendo las demandas obligatorias del Banco Central y garantizando la conformidad regulatoria e integración de los sistemas financieros.
 
@@ -20,7 +20,7 @@ En ambos proyectos, actué estratégicamente junto a los equipos de producto, di
 ## Desafíos
 
 - Rediseñar la experiencia de una app de escala nacional, con usuarios de distintos niveles de alfabetización digital
-- Garantizar conformidad con los criterios WCAG 2.1 AA en todas las pantallas y flujos
+- Garantizar conformidad con las directrices WCAG en todas las pantallas y flujos
 - Alinear la interfaz a la identidad institucional del Ministerio y a las directrices actualizadas del programa
 - Involucrar distintos stakeholders (gobierno, desarrollo, accesibilidad) en un proceso colaborativo y transparente
 - Crear e implementar un design system reutilizable, escalable y accesible adoptado por el equipo de desarrollo
@@ -46,7 +46,7 @@ En ambos proyectos, actué estratégicamente junto a los equipos de producto, di
 
 **Service blueprint:** mapeo de APIs y servicios involucrados para garantizar una experiencia técnica y funcional robusta.
 
-**Accesibilidad digital:** proyecto conducido siguiendo las directrices WCAG 2.1 AA, con validaciones junto al equipo especializado en todas las etapas.
+**Accesibilidad digital:** proyecto conducido siguiendo las directrices WCAG, con validaciones junto al equipo especializado en todas las etapas.
 
 ## Soluciones
 
@@ -66,7 +66,7 @@ En ambos proyectos, actué estratégicamente junto a los equipos de producto, di
 
 **Estrategia & Métricas:** OKRs, North Star Metric, KPI Dashboards
 
-**Accesibilidad:** Inclusive Design, WCAG 2.1 AA
+**Accesibilidad:** Inclusive Design, WCAG
 
 **Stakeholders & Comunicación:** Stakeholder Mapping, Matriz RACI
 
@@ -80,8 +80,8 @@ En ambos proyectos, actué estratégicamente junto a los equipos de producto, di
 
 ## Resultados
 
-- App rediseñada con una experiencia más intuitiva, clara y accesible para más de 14 millones de beneficiarios
-- Conformidad con los criterios WCAG 2.1 AA garantizada en todos los flujos
+- App rediseñada con una experiencia más intuitiva, clara y accesible para los más de 18 millones de familias atendidas por el programa
+- Conformidad con las directrices WCAG garantizada en todos los flujos
 - Mayor independencia del ciudadano para hacer seguimiento y comprender sus beneficios
 - Design system implementado como referencia para la evolución continua de la app
 - Equipo interno más alineado y capacitado para sostener las próximas iteraciones

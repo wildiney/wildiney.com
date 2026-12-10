@@ -1,6 +1,6 @@
 ---
 title: "Aplicativo Programa Bolsa Família"
-description: "Redesign completo do aplicativo do Programa Bolsa Família, canal de autoatendimento para mais de 14 milhões de famílias, com foco em acessibilidade WCAG AA."
+description: "Redesign completo do aplicativo do Programa Bolsa Família, canal de autoatendimento para mais de 18 milhões de famílias, com foco em acessibilidade WCAG."
 company: "Globalweb Corp."
 role: "Senior Product Designer"
 year: "2022–2025"
@@ -11,7 +11,7 @@ noindex: true
 
 ## Contexto
 
-Liderei o redesign completo do aplicativo do Programa Bolsa Família, um dos principais canais de autoatendimento entre o Governo Federal e mais de 14 milhões de famílias beneficiárias em todo o país. O app permite acompanhar o status do benefício, consultar calendários de pagamento, rastrear o cartão e realizar ações como bloqueio e desbloqueio. Antes do redesenho, o aplicativo enfrentava problemas de acessibilidade, navegação pouco clara e interface desalinhada à identidade institucional do Ministério do Desenvolvimento e Assistência Social.
+Liderei o redesign completo do aplicativo do Programa Bolsa Família, um dos principais canais de autoatendimento entre o Governo Federal e mais de 18 milhões de famílias beneficiárias em todo o país. O app permite acompanhar o status do benefício, consultar calendários de pagamento, rastrear o cartão e realizar ações como bloqueio e desbloqueio. Antes do redesenho, o aplicativo enfrentava problemas de acessibilidade, navegação pouco clara e interface desalinhada à identidade institucional do Ministério do Desenvolvimento e Assistência Social.
 
 No mesmo período, atuei no projeto de Open Finance da Caixa Econômica Federal, atendendo às demandas obrigatórias do Banco Central e garantindo conformidade regulatória e integração dos sistemas financeiros.
 
@@ -20,7 +20,7 @@ Em ambos os projetos, trabalhei estrategicamente junto a produto, design e tecno
 ## Desafios
 
 - Redesenhar a experiência de um app de escala nacional, com usuários de diferentes níveis de letramento digital
-- Garantir conformidade com os critérios WCAG 2.1 AA em todas as telas e fluxos
+- Garantir conformidade com as diretrizes WCAG em todas as telas e fluxos
 - Alinhar a interface à identidade institucional do Ministério e às diretrizes atualizadas do programa
 - Engajar diferentes stakeholders (governo, desenvolvimento, acessibilidade) em um processo colaborativo e transparente
 - Criar e implementar um design system reutilizável, escalável e acessível adotado pelo time de desenvolvimento
@@ -46,7 +46,7 @@ Em ambos os projetos, trabalhei estrategicamente junto a produto, design e tecno
 
 **Service blueprint:** mapeamento de APIs e serviços envolvidos para garantir uma experiência técnica e funcional robusta.
 
-**Acessibilidade digital:** projeto conduzido seguindo as diretrizes WCAG 2.1 AA, com validações junto ao time especializado em todas as etapas.
+**Acessibilidade digital:** projeto conduzido seguindo as diretrizes WCAG, com validações junto ao time especializado em todas as etapas.
 
 ## Soluções
 
@@ -66,7 +66,7 @@ Em ambos os projetos, trabalhei estrategicamente junto a produto, design e tecno
 
 **Estratégia & Métricas:** OKRs, North Star Metric, KPI Dashboards
 
-**Acessibilidade:** Inclusive Design, WCAG 2.1 AA
+**Acessibilidade:** Inclusive Design, WCAG
 
 **Stakeholders & Comunicação:** Stakeholder Mapping, RACI Matrix
 
@@ -80,8 +80,8 @@ Em ambos os projetos, trabalhei estrategicamente junto a produto, design e tecno
 
 ## Resultados
 
-- App redesenhado com experiência mais intuitiva, clara e acessível para mais de 14 milhões de beneficiários
-- Conformidade com os critérios WCAG 2.1 AA garantida em todos os fluxos
+- App redesenhado com experiência mais intuitiva, clara e acessível para as mais de 18 milhões de famílias atendidas pelo programa
+- Conformidade com as diretrizes WCAG garantida em todos os fluxos
 - Maior independência do cidadão para acompanhar e entender seus benefícios
 - Design system implementado como referência para a evolução contínua do app
 - Time interno mais alinhado e capacitado para sustentar as próximas iterações

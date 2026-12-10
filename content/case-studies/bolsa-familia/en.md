@@ -1,6 +1,6 @@
 ---
 title: "Bolsa Família Program App"
-description: "Full redesign of the Bolsa Família Program app, a self-service channel for over 14 million families, focused on WCAG AA accessibility."
+description: "Full redesign of the Bolsa Família Program app, a self-service channel for over 18 million families, focused on WCAG accessibility."
 company: "Globalweb Corp."
 role: "Senior Product Designer"
 year: "2022–2025"
@@ -11,7 +11,7 @@ noindex: true
 
 ## Context
 
-I led the complete redesign of the Bolsa Família program app, one of the main self-service channels between the Federal Government and over 14 million beneficiary families across the country. The app allows users to track benefit status, check payment calendars, trace their card, and perform actions such as blocking and unblocking it. Before the redesign, the app had accessibility issues, unclear navigation, and an interface misaligned with the institutional identity of the Ministry of Social Development.
+I led the complete redesign of the Bolsa Família program app, one of the main self-service channels between the Federal Government and over 18 million beneficiary families across the country. The app allows users to track benefit status, check payment calendars, trace their card, and perform actions such as blocking and unblocking it. Before the redesign, the app had accessibility issues, unclear navigation, and an interface misaligned with the institutional identity of the Ministry of Social Development.
 
 During the same period, I also worked on the Open Finance project for Caixa Econômica Federal, addressing mandatory Central Bank requirements and ensuring regulatory compliance and financial system integration.
 
@@ -20,7 +20,7 @@ Across both projects, I worked strategically alongside product, design, and tech
 ## Challenges
 
 - Redesign the experience of a national-scale app serving users with widely varying levels of digital literacy
-- Ensure compliance with WCAG 2.1 AA criteria across all screens and flows
+- Ensure compliance with WCAG guidelines across all screens and flows
 - Align the interface with the Ministry's institutional identity and the program's updated guidelines
 - Engage diverse stakeholders (government, development, accessibility teams) in a collaborative and transparent process
 - Create and implement a reusable, scalable, and accessible design system adopted by the development team
@@ -46,7 +46,7 @@ Across both projects, I worked strategically alongside product, design, and tech
 
 **Service blueprint:** mapping APIs and services involved to ensure a robust technical and functional experience.
 
-**Digital accessibility:** project conducted following WCAG 2.1 AA guidelines, with validations alongside the specialized accessibility team at every stage.
+**Digital accessibility:** project conducted following WCAG guidelines, with validations alongside the specialized accessibility team at every stage.
 
 ## Solutions
 
@@ -66,7 +66,7 @@ Across both projects, I worked strategically alongside product, design, and tech
 
 **Strategy & Metrics:** OKRs, North Star Metric, KPI Dashboards
 
-**Accessibility:** Inclusive Design, WCAG 2.1 AA
+**Accessibility:** Inclusive Design, WCAG
 
 **Stakeholders & Communication:** Stakeholder Mapping, RACI Matrix
 
@@ -80,8 +80,8 @@ Across both projects, I worked strategically alongside product, design, and tech
 
 ## Results
 
-- App redesigned with a more intuitive, clear, and accessible experience for over 14 million beneficiaries
-- WCAG 2.1 AA compliance ensured across all flows
+- App redesigned with a more intuitive, clear, and accessible experience for the more than 18 million families served by the program
+- Compliance with WCAG guidelines ensured across all flows
 - Greater citizen independence in tracking and understanding their benefits
 - Design system implemented as the reference for the app's ongoing evolution
 - Internal team more aligned and capable of sustaining future iterations
