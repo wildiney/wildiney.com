@@ -6,51 +6,169 @@ Portfolio pessoal com artigos, estudos de caso e agenda de contato.
 
 ## Artigos
 
-### A IA do dia a dia
-URL: https://wildiney.com/articles/a-ia-do-dia-a-dia/
-Date: 2026-10-23
-Description: Norman, Torvalds e Martin definem onde fica a responsabilidade humana no uso da IA. A conversa não é usar ou não, mas onde, quando e como.
+### Defaults rather than choices
+URL: https://wildiney.com/articles/defaults-rather-than-choices/
+Date: 2026-12-10
+Description: Skills acumulam regras sem revisão nem teste. Estudos sobre AGENTS.md e skills mostram que nem sempre melhoram o resultado, e como testar a sua.
 
-Don Norman, autor de "O Design do Dia a Dia", acordou às 3 da manhã com a peça que faltava em um raciocínio sobre IA. Depois de uma hora de conversa com o Claude, o material já enchia várias páginas. Como o artigo inteiro tomaria uma semana ou mais, pediu um resumo de uma página. O Claude redigiu a maior parte e Norman revisou o texto, reescrevendo trechos, e declarou a coautoria. Por fim, avisou que normalmente não deixa a IA escrever por ele, como quem já prevê um possível dano à própria imagem. Um profissional que ensinou gerações tem obrigação de se provar por ter usado uma ferramenta? Teria que voltar ao sulfite e à máquina de escrever para comprovar a qualidade do seu trabalho?
+A skill de frontend da Anthropic lista o background creme, textos com serifa e accent color terracota. Sobre o laranja (#D97757), está documentado que é a accent color da própria interface do Claude, então em um briefing básico, sem muitos detalhes, fica fácil de ver que a página foi gerada por IA, que puxa a cor da própria marca da Anthropic.
 
-Em julho, Linus Torvalds escreveu que o Linux "não é um desses projetos anti-IA". No kernel do Linux, é permitido que a IA ajude nas contribuições, desde que o profissional responsável assine, afinal ferramenta não tem autoria legal e nem deve responder pelo resultado. Pelo menos eu ainda não vi ninguém parabenizando o Excel pelos resultados do semestre.
+O arquivo chama esses traços de "defaults rather than choices", e um sétimo do texto da skill é uma grande lista do que evitar. Skills feitas por outras pessoas/empresas ensinam o modo de pensar de quem escreveu, e a maioria das pessoas começa a criar skills pedindo apenas para acrescentar regras. Raramente pedem revisão ou pedem para a própria IA achar incoerências e, principalmente, nunca testam. Afinal, se funcionou uma vez e trouxe algum resultado, está testado!
 
-Robert C. Martin, autor de Clean Code, escreveu no X, em 23 de julho, que a estratégia atual dele é não ler o código dos agentes. No lugar disso, cerca os agentes de restrições como testes unitários, cenários em Gherkin e cobertura de testes. Em outra resposta no mesmo fio, disse que os agentes escrevem as ferramentas que checam essas restrições e que elas são determinísticas, ou seja, rodam do mesmo jeito toda vez.
+A IA, por padrão, só acrescenta e não mexe no que já foi definido, afinal foram meses pedindo para que ela agisse dessa forma, então a skill vira um depósito de pedidos, inclusive repetidos, que entram inteiros no contexto a cada ativação. A IA pode reescrever, mas isso não é o comportamento padrão.
 
-A IA vai ocupar cada vez mais espaço e, nos três casos, autoridades em cada área definem como ela deve ser usada. Cada uma põe a responsabilidade do profissional em um ponto diferente. Norman ficou com a origem, que foi o raciocínio, e com a saída, que foi a reescrita e a coautoria declarada. Sob Linus Torvalds, o kernel fixou a responsabilidade no profissional que revisou o código gerado pela IA. Martin pôs nas restrições que ele exige dos agentes, e por isso pode abrir mão de ler o código.
+No estudo do AGENTS.md, o acerto médio em 138 tarefas foi de 60% sem o arquivo, 58% com o arquivo escrito por IA e 62% com o arquivo escrito por desenvolvedores. Só a vantagem do humano sobre a IA é estatisticamente confiável, e os dois encarecem a tarefa em cerca de 20%. No WebDev-Skills-Bench (desenvolvimento web), a skill indicada derrubou o acerto do Sonnet 4 em 4,2 pontos percentuais, e uma de outra tecnologia, só do mesmo tamanho, em 3,3.
 
-Observando esses casos, podemos dizer que a conversa não deve mais ser sobre usar a IA ou não, mas sobre definir onde, quando e de que forma ela será usada no seu projeto.
+Em skills de UX writing, pesquisa, persona ou especificação, usar o conhecimento do próprio time melhora a skill, pois a expertise no seu produto pesa mais que a média do mercado, e a voz e a marca da empresa têm de aparecer nos resultados.
 
-Em produto e design, o profissional define e o agente executa. Times de produto já são donos do enquadramento do problema, que corresponde à origem de Norman, e do critério de aceite, que é o mesmo tipo de restrição que Martin impõe aos agentes. Seguindo o exemplo dessas autoridades, cabe a você decidir em quais processos o seu agente deve atuar, sempre assumindo a responsabilidade pelo retorno, que é a parte que merece ser cobrada.
+Para saber se a skill entrega isso, rode a mesma tarefa com e sem ela, mais de uma vez, no modelo que o time usa: um acerto isolado pode ser só variação do modelo.
 
-E se você chegou até aqui pensando: "Pare com isso! A IA é uma bolha!", eu te digo: com certeza! Não é uma questão de se ela vai estourar, mas de quando. Ainda assim, em 2000 estourou a bolha da internet, e hoje ela está mais presente do que nunca no design do dia a dia.
+A Anthropic recomenda template rígido para dado que outro sistema lê e formato flexível para análise. Com campos fixos, o teste vira conferir campos. A API impõe o esquema JSON; a skill pede o formato em texto.
 
----
-
-Fontes: [Don Norman, Substack](https://donnorman1.substack.com/p/refinement-or-containment) · [Documentação do kernel Linux (coding assistants)](https://docs.kernel.org/process/coding-assistants.html) · [Virtualization Review](https://virtualizationreview.com/articles/2026/07/16/linus-torvalds-says-linux-kernel-is-not-an-anti-ai-project.aspx) · [Robert C. Martin (Uncle Bob), X](https://x.com/unclebobmartin/status/2080257779395154409) · [Robert C. Martin (Uncle Bob), X, resposta sobre ferramentas determinísticas](https://x.com/unclebobmartin/status/2080392677753790875)
+Antes de incluir novas regras e pedidos, diga à IA para revisar a skill inteira e reescrever sem repetições. Sua skill nasce de um erro que você viu a IA cometer sem ela, e as skills da comunidade mostram como outras pessoas resolveram seus próprios problemas.
 
 ---
 
-### 88% das empresas brasileiras não sabem o retorno financeiro da IA
-URL: https://wildiney.com/articles/ia-retorno-financeiro-totvs-mit-sloan/
-Date: 2026-10-22
-Description: 80% das empresas brasileiras usam ou testam IA, mas 88% não sabem o retorno. Só 8% a integram ao ERP, o fator mais decisivo segundo o estudo.
-
-80% das empresas brasileiras testam ou usam IA de alguma forma, mas 88% não sabem que retorno financeiro a IA traz. São respostas a perguntas diferentes do mesmo estudo da MIT SMR Brasil, encomendado pela TOTVS e conduzido pela CNEX com 583 profissionais de empresas de diversos portes, por isso a soma passa de 100%.
-
-Com 80% testando ou usando, a IA parece já fazer parte da empresa. Será? Só 7% a levam ao centro do negócio e 86% não medem quanto gastam com ela. Apenas 8% integram a IA de forma ampla aos sistemas de gestão (ERP), fator que o estudo aponta como o mais decisivo para o sucesso. Alex Meincheim, CEO da UpFlux, parceira da TOTVS, disse à Times Brasil, durante o Universo TOTVS, que na maioria das empresas a IA ainda está no nível da pessoa física.
-
-O ganho no nível individual é de quem usa, em tarefas como escrever e-mail ou montar apresentação. No nível da empresa, ele aparece em um número da operação, como a economia em compras que Meincheim deu de exemplo. Com 88% sem saber o retorno, vale ligar cada uso da IA a um número da operação, para que o ganho comece a aparecer nos números da empresa.
+Fontes: [Anthropic, frontend-design SKILL.md](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) · [Anthropic, Skill authoring best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) · [Anthropic, Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) · [Evaluating AGENTS.md (arXiv)](https://arxiv.org/abs/2602.11988) · [WebDev-Skills-Bench (arXiv)](https://arxiv.org/abs/2608.23067)
 
 ---
 
-Fontes: [Forbes Brasil](https://forbes.com.br/forbes-tech/2026/10/ia-chega-a-80-das-empresas-brasileiras-mas-so-7-usa-no-centro-do-negocio/) · [Times Brasil (Licenciado Exclusivo CNBC)](https://timesbrasil.com.br/empresas-e-negocios/ia-precisa-sair-do-cpf-e-gerar-resultado-no-cnpj/)
+### Os detalhes fazem o produto
+URL: https://wildiney.com/articles/os-detalhes-fazem-o-produto/
+Date: 2026-12-05
+Description: Da tala de compensado de Charles e Ray Eames ao título de anúncio no Bing, que elevou a receita em 12%: escolhas pequenas no ponto exato em que alguém usa a coisa.
+
+"Os detalhes não são detalhes, eles fazem o produto." (frase atribuída a Charles Eames)
+
+Os designers Charles e Ray Eames usaram a perna de Charles como molde para uma tala de madeira. A Eames Foundation conta que tirar o gesso arrancou todos os pelos dele.
+
+Em 1942, os dois encararam um problema da Segunda Guerra: talas de metal que vibravam no transporte e causavam novos ferimentos. Em até um ano, fizeram a versão de compensado moldado. Nela, quem socorria tinha por onde passar as ataduras: furos simétricos, que também aliviam a tensão da madeira curvada. Pela estimativa da fundação, foram 150 mil talas até o fim da guerra.
+
+Ray e Charles se conheceram na academia de arte de Cranbrook, casaram em 1941 e trabalharam juntos em móveis, tecidos, filmes e na casa onde moraram. Com a moldagem dominada, vieram as cadeiras, a primeira produzida pela Herman Miller.
+
+A frase vem de um curta de 1961 sobre um sistema de mobiliário para dormitórios de estudantes e vale para qualquer coisa que alguém vá usar. Podemos ler nela um alerta sobre um hábito, o de chamar algo de detalhe antes de saber o que aquilo faz pelo produto.
+
+No Bing, o buscador da Microsoft, uma nova exibição dos títulos de anúncios aumentou a receita em 12%, o que daria mais de US$ 100 milhões por ano só nos Estados Unidos.
+
+A ideia, uma entre centenas, passou mais de seis meses com a prioridade baixa que os gerentes de programa deram a ela. Saiu da fila quando um engenheiro notou que o custo era pequeno e rodou um teste A/B. Ron Kohavi, que comandava a experimentação na Microsoft, e Stefan Thomke, professor de Harvard, chamaram a mudança de melhor ideia de receita da história do Bing.
+
+O furo por onde o socorrista passava a atadura e o título do anúncio que aparece para quem busca no Bing são escolhas pequenas, no ponto exato em que alguém usa a coisa. É de escolhas assim que a frase de Eames fala.
+
+Em uma fila de pedidos, a ordem costuma seguir o tamanho aparente de cada item, e o que parece menor vai para o fim. Antes de fechar essa ordem, ajuda perguntar onde o item toca quem usa. Quando é no texto de um botão ou na ordem dos campos em um cadastro, ele pede o mesmo cuidado das decisões grandes, porque o resultado pode estar ali.
+
+---
+
+Fontes: [Herman Miller](https://www.hermanmiller.com/stories/why-magazine/frame-by-frame/) · [Eames Foundation](https://eamesfoundation.org/?p=3293) · [The Met](https://www.metmuseum.org/essays/charles-eames-1907-78-and-ray-eames-1912-88) · [Harvard Business Review](https://hbr.org/2017/09/the-surprising-power-of-online-experiments)
+
+---
+
+### A margem é o que mostra se a decisão de produto se paga
+URL: https://wildiney.com/articles/a-margem-e-o-que-mostra-se-a-decisao-de-produto-se-paga/
+Date: 2026-12-03
+Description: A Nu atendia um cliente ativo por US$ 0,80 ao mês, e o Mercado Livre baixou o piso do frete grátis para R$ 19. Os dois casos mostram por que olhar o custo de cada uso.
+
+O custo para atender um cliente ativo da Nu, dona do Nubank, foi de US$ 0,80 por mês no 3º trimestre de 2022. No 4º trimestre de 2025, estava em US$ 0,80. Nesse intervalo, a receita média mensal por cliente ativo (ARPAC, Average Revenue per Active Customer) foi de US$ 7,90 para US$ 15.
+
+Toda decisão de produto cai em uma linha do P&L (Profit & Loss), a demonstração de resultado: o que a empresa recebe, menos o que gasta, dá o lucro. O custo de cada uso, como infraestrutura, frete ou consulta a parceiro, entra no custo da receita. A margem bruta é a fatia da receita líquida que sobra depois do custo da receita. A margem é o que mostra se a decisão se paga.
+
+Em 6 de junho de 2025, o Mercado Livre baixou o piso do frete grátis no Brasil de R$ 79 para R$ 19. A carta aos acionistas do 1º trimestre de 2026 trata o frete grátis como investimento de longo prazo no comportamento do usuário. A margem bruta consolidada ficou 3 pontos percentuais abaixo da do ano anterior, o que a carta atribui ao piso menor e ao crescimento das vendas próprias.
+
+No Brasil, os itens vendidos cresceram 56% e o custo unitário de frete caiu 17% em moeda local no 1º trimestre de 2026, sobre o mesmo trimestre de 2025. Nos envios grátis de ticket baixo, o que sobra de cada envio caiu quando o piso baixou. A carta informa que quase metade dessa queda já voltou, por escala, eficiência e algum ajuste de preço, e que algumas faixas abaixo de R$ 79 já empatam.
+
+Nos dois casos, vale olhar o custo de cada uso quando o uso cresce. Na Nu, o custo por cliente estava igual nas duas pontas. No Mercado Livre, o custo por envio caiu com o volume. Em um recurso de IA vendido a preço fixo, o custo sobe a cada consulta, e quem usa mais reduz a margem.
+
+Na sua feature, comece pela unidade de medida: por cliente ativo, como na Nu, ou por envio, como no Mercado Livre, e não pelo total. Depois, dobre o uso no papel. Se o custo por unidade sobe, a empresa pode aceitar uma margem menor, subir o preço para todos ou cobrar mais de quem usa mais.
+
+---
+
+Fontes: [Nu Holdings, resultados do 3T22](https://building.nu.com/nu-holdings-results-for-q3-2022-growing-strong-and-profitable/) · [Nu Holdings, resultados do 4T25](https://nu.com/en/newsroom/company/nu-holdings-ltd-reports-fourth-quarter-and-full-year-2025-financial-results) · [MercadoLibre, carta aos acionistas 1T26 (8-K ex. 99.1, SEC)](https://www.sec.gov/Archives/edgar/data/0001099590/000109959026000014/meli-20260507xex991.htm) · [Bloomberg Línea](https://www.bloomberglinea.com.br/negocios/mercado-livre-reage-a-competicao-e-aposta-em-frete-gratis-em-compras-a-partir-de-r-19/)
+
+---
+
+### O que a Reverse Jakob's Law muda na sua busca
+URL: https://wildiney.com/articles/o-que-a-reverse-jakobs-law-muda-na-sua-busca/
+Date: 2026-11-26
+Description: Mesmo sem uma linha de IA, seu produto é comparado com os que têm IA. A expectativa aprendida no chatbot chega à sua busca, e o log mostra quando isso acontece.
+
+Mesmo sem uma linha de IA, seu produto é comparado todos os dias com os que têm IA. Em 4 de novembro, Jakob Nielsen publicou uma extensão da Jakob's Law que trata disso.
+
+A Jakob's Law, de 2000, diz que o usuário passa a maior parte do tempo em outros produtos e espera que o seu funcione igual a eles. Segundo Nielsen, hoje esses outros produtos incluem os de IA.
+
+Ele chama de Reverse Jakob's Law o efeito de volta: o hábito adquirido nos produtos de IA vira a régua, e os produtos sem IA, com busca e formulário rígidos, parecem ultrapassados.
+
+Os exemplos vêm de coisas que todo mundo já usou: a busca que só acha a palavra exata, o filtro de 12 cliques, o formulário que não aceita o telefone por causa de um parêntese. Para Nielsen, uma hora por dia de conversa com uma IA, que entende pedido mal escrito, é o suficiente para essa mesma busca parecer "brain-dead".
+
+O risco maior está em atualizar só a aparência. Nielsen chama de "near-convention" o controle que parece o padrão e se comporta de outro jeito. Um campo de texto estilo chat sobre uma busca que casa só palavra exata é isso. Quem aprendeu a escrever a frase inteira em um chatbot escreve a frase inteira ali, e a busca pode devolver zero resultados.
+
+O campo de texto estilo chat vazio, segundo Nielsen, é um retângulo que não diz o que o sistema faz. Exemplos de prompt e sugestões clicáveis devolvem ao campo o que a heurística de Nielsen de 1994 pede: opções visíveis, para a pessoa reconhecer em vez de lembrar. O filtro de 12 cliques e o campo estilo chat vazio falham em pontas opostas: o filtro exige que a pessoa conheça a estrutura do catálogo, o campo exige que ela formule tudo sozinha. Por isso, em busca, faz sentido manter os dois caminhos: texto livre que aceita a frase bagunçada e filtros visíveis para quem não sabe o que pedir.
+
+Na manutenção de um produto com busca e formulários rígidos, a ordem de trabalho é esta:
+
+1. Medir o descompasso no log: consultas sem resultado e sessões em que a pessoa digita de novo, com outras palavras, logo em seguida; nos formulários, os campos onde mais gente erra e corrige. Inclusive, a leitura do log é importante por outros motivos. Em busca de e-commerce, eu costumava ler o log para achar os erros de digitação mais frequentes e mapeá-los para a sugestão certa.
+2. Observar 5 pessoas na tarefa principal e ver se escrevem frases inteiras na busca, sem pedir que façam isso.
+3. Quando o produto não bate com o que a pessoa espera, Nielsen aconselha mudar o design primeiro e ensinar o usuário só em último caso. Na rotina, o campo de telefone aceita o parêntese solto e o dado é limpo depois.
+
+Antes de sair redesenhando seus formulários e seu campo de busca, abra o log. E se você ainda não tem, crie um! Seu público pode ainda não cobrar isso, mas quem usa IA em outros produtos leva essa expectativa para o seu, e o log mostra quando ela chega. Você tem que definir o melhor momento de virar a chave.
+
+---
+
+Fontes: [Jakob Nielsen (Substack)](https://jakobnielsenphd.substack.com/p/user-expectations) · [Nielsen Norman Group, 10 Usability Heuristics (1994)](https://www.nngroup.com/articles/ten-usability-heuristics/)
+
+---
+
+### A linguagem de quem controla os recursos
+URL: https://wildiney.com/articles/a-linguagem-de-quem-controla-os-recursos/
+Date: 2026-11-19
+Description: Menos de 5% dos pesquisados pela McKinsey viam líderes capazes de decidir sobre design com objetividade. A ideia precisa sair do workshop traduzida para quem libera a verba.
+
+Menos de 5% dos pesquisados pela McKinsey disseram que seus líderes conseguiam tomar decisões objetivas de design. Quando o tema chega ao topo, segundo o relatório, os executivos decidem por intuição.
+
+Peter Makeshoff, no Designer Daily, parte de uma premissa que combina com esse número: o método conta com que a melhor ideia prevaleça, mas quem decide responde a orçamento, hierarquia e incentivo. O designer eficaz, escreve ele, defende a mudança "na linguagem de quem controla os recursos". Lido assim, o workshop precisa sair com a ideia já traduzida para quem libera a verba.
+
+A McKinsey, que tem uma prática de design, acompanhou 300 empresas por cinco anos. Pouco mais de 50% admitiram não ter forma objetiva de avaliar ou definir metas para o resultado do time de design, e, sem uma ligação clara com o negócio, a liderança costuma hesitar em redistribuir em favor do design um orçamento que já é curto. Podemos ler a métrica como a unidade em que a conversa sobre verba acontece. Sem ela, designer e diretor falam de coisas diferentes.
+
+Em um estudo publicado em 1996 com 15 empresas de idade média de 96 anos, Dougherty e Hardy encontraram produto novo travado porque quem inovava não tinha poder para ligá-lo aos recursos, aos processos e à estratégia. Em 1997, os autores separaram dois cenários: com o poder a favor da inovação, a equipe usa as competências da empresa; com o poder contra, se ocupa de proteger a ideia. Trazido para um workshop de discovery, o achado vira uma pergunta prática: quem na sala tem poder de ligar a ideia ao orçamento?
+
+Podemos ler o caso de um grupo de equipamentos médicos, que a McKinsey não nomeia, como o cenário de poder alinhado. O compromisso do CEO e dos executivos era intenso, e o bônus deles apontava para o mesmo critério: usabilidade de uma nova máquina cirúrgica e satisfação dos cirurgiões. Parece que a medida de usabilidade produziu o dado e o bônus deu ao dado um lugar na decisão.
+
+Quem decide e libera o orçamento precisa estar na sala. Com essa pessoa presente, a primeira pergunta é que critério de aceite ela reconhece, antes de qualquer protótipo, porque é por esse critério que ela ordena a fila. Se a resposta for intuição, o protótipo precisa chegar com a métrica junto. A proposta vai na unidade dela: custo, prazo, risco ou a meta que entra no bônus. É nessa unidade que a verba se negocia. Também cabe levar mais de uma formulação do problema e deixar que ela escolha. Don Norman descreveu em 2013 o método: tratar o problema do briefing como sugestão e adiar a solução.
+
+---
+
+Fontes: [McKinsey Quarterly](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-business-value-of-design) · [Academy of Management Journal (resumo, Dougherty e Hardy 1996, via Universidade de Melbourne)](https://findanexpert.unimelb.edu.au/scholarlywork/1038368-sustained-product-innovation-in-large--mature-organizations--overcoming-innovation-to-organization-problems) · [European Management Journal (resumo, Hardy e Dougherty 1997, via IDEAS/RePEc)](https://ideas.repec.org/a/eee/eurman/v15y1997i1p16-27.html) · [Core77 (Don Norman, 2013)](https://www.core77.com/posts/24579/) · [Designer Daily (Makeshoff)](https://www.designer-daily.com/the-design-thinking-bubble-that-needs-to-pop-252121)
+
+---
+
+### O risco que a Apple escreveu é um requisito de produto
+URL: https://wildiney.com/articles/o-risco-que-a-apple-escreveu-e-um-requisito-de-produto/
+Date: 2026-11-12
+Description: No relatório anual, a Apple avisa que agentes de IA podem agir de forma imprevisível e irreversível. Para quem desenha produto, são requisitos de design em linguagem jurídica.
+
+A Apple escreveu em seu relatório anual (o 10-K), divulgado em 3 de novembro, que agentes de IA podem agir de formas não intencionais ou imprevisíveis. O fator de risco de IA fala em dano de reputação, competitivo e financeiro. Quem desenha produto encontra ali também requisitos de design em linguagem jurídica.
+
+O parágrafo descreve agentes que acessam sistemas, alteram código, enviam comunicações e concluem transações. Sobre as consequências, o texto aponta que apagar dados ou concluir transações pode ser difícil ou impossível de reverter. Sobre o teste, afirma que muitas dessas tecnologias não são determinísticas, que o comportamento delas pode ser difícil de antecipar, controlar, testar e auditar e que os erros podem se acumular em fluxos de várias etapas.
+
+Podemos ler a irreversibilidade como critério de autonomia. A heurística 3 de Nielsen (controle e liberdade do usuário) pede uma saída de emergência para deixar a ação indesejada sem passar por um processo longo. Na tela, a saída de emergência vem depois de um clique do próprio usuário. Com agente, vem depois de uma ação que o usuário talvez nem tenha visto, então ela tem que existir antes. A heurística 5 (prevenção de erros) dá uma das formas desse "antes": uma opção de confirmação apresentada ao usuário antes de ele se comprometer com a ação.
+
+Em um fluxo de várias etapas, o erro pequeno da etapa dois vira a premissa da etapa três, e o agente segue em frente a partir dele. Se só o resultado final é conferido, ninguém sabe onde o erro começou. E quando a tecnologia não é determinística, repetir o mesmo pedido pode produzir outro caminho, o que deixa o teste do resultado final ainda menos informativo.
+
+Dá para transformar essas leituras em passos:
+1. Listar cada ação que o agente pode executar e marcar se tem volta.
+2. Pedir confirmação do usuário nas ações sem volta (apagar, pagar e, conforme o produto, enviar) e deixar as reversíveis rodarem com aviso e botão de desfazer.
+3. Registrar cada etapa do fluxo, com o que o agente leu e o que decidiu.
+4. Escrever o critério de aceite para cada etapa, além do resultado final.
+
+Daí sai uma regra de design: quanto mais difícil de testar é uma ação, mais cedo o usuário precisa poder pará-la. Confirmação antes, quando não tem volta; desfazer depois, quando tem.
+
+---
+
+Fontes: [CNBC](https://www.cnbc.com/2026/11/03/apple-warns-of-ai-agents-behave-in-unintended-or-unpredictable-ways.html) · [SEC (Apple 10-K FY2026)](https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000026/aapl-20260926.htm) · [Nielsen Norman Group](https://www.nngroup.com/articles/ten-usability-heuristics/)
 
 ---
 
 ### Enquanto há lucro, há tokens
 URL: https://wildiney.com/articles/roi-ia-engenharia-lucro-da-mesa/
-Date: 2026-10-22
+Date: 2026-11-03
 Description: Uma empresa de trading foi de US$ 500 mil a US$ 8 milhões por mês em IA sem pedir retorno. Nas outras, a contagem de pull requests ainda não mostra ROI.
 
 A conta de IA de uma empresa de trading quantitativo passou de US$ 500 mil por mês em janeiro para US$ 8 milhões em setembro. Como se aprova um aumento desse tamanho?
@@ -69,9 +187,51 @@ Fontes: [Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/whats-th
 
 ---
 
+### A IA do dia a dia
+URL: https://wildiney.com/articles/a-ia-do-dia-a-dia/
+Date: 2026-10-29
+Description: Norman, Torvalds e Martin definem onde fica a responsabilidade humana no uso da IA. A conversa não é usar ou não, mas onde, quando e como.
+
+Don Norman, autor de "O Design do Dia a Dia", acordou às 3 da manhã com a peça que faltava em um raciocínio sobre IA. Depois de uma hora de conversa com o Claude, o material já enchia várias páginas. Como o artigo inteiro tomaria uma semana ou mais, pediu um resumo de uma página. O Claude redigiu a maior parte e Norman revisou o texto, reescrevendo trechos, e declarou a coautoria. Por fim, avisou que normalmente não deixa a IA escrever por ele, como quem já prevê um possível dano à própria imagem. Um profissional que ensinou gerações tem obrigação de se provar por ter usado uma ferramenta? Teria que voltar ao sulfite e à máquina de escrever para comprovar a qualidade do seu trabalho?
+
+Em julho, Linus Torvalds escreveu que o Linux "não é um desses projetos anti-IA". No kernel do Linux, é permitido que a IA ajude nas contribuições, desde que o profissional responsável assine, afinal ferramenta não tem autoria legal e nem deve responder pelo resultado. Pelo menos eu ainda não vi ninguém parabenizando o Excel pelos resultados do semestre.
+
+Robert C. Martin, autor de Clean Code, escreveu no X, em 23 de julho, que a estratégia atual dele é não ler o código dos agentes. No lugar disso, cerca os agentes de restrições como testes unitários, cenários em Gherkin e cobertura de testes. Em outra resposta no mesmo fio, disse que os agentes escrevem as ferramentas que checam essas restrições e que elas são determinísticas, ou seja, rodam do mesmo jeito toda vez.
+
+A IA vai ocupar cada vez mais espaço e, nos três casos, autoridades em cada área definem como ela deve ser usada. Cada uma põe a responsabilidade do profissional em um ponto diferente. Norman ficou com a origem, que foi o raciocínio, e com a saída, que foi a reescrita e a coautoria declarada. Sob Linus Torvalds, o kernel fixou a responsabilidade no profissional que revisou o código gerado pela IA. Martin pôs nas restrições que ele exige dos agentes, e por isso pode abrir mão de ler o código.
+
+Observando esses casos, podemos dizer que a conversa não deve mais ser sobre usar a IA ou não, mas sobre definir onde, quando e de que forma ela será usada no seu projeto.
+
+Em produto e design, o profissional define e o agente executa. Times de produto já são donos do enquadramento do problema, que corresponde à origem de Norman, e do critério de aceite, que é o mesmo tipo de restrição que Martin impõe aos agentes. Seguindo o exemplo dessas autoridades, cabe a você decidir em quais processos o seu agente deve atuar, sempre assumindo a responsabilidade pelo retorno, que é a parte que merece ser cobrada.
+
+E se você chegou até aqui pensando: "Pare com isso! A IA é uma bolha!", eu te digo: Com certeza! Não é uma questão de se ela vai estourar, mas de quando. Ainda assim, em 2000 estourou a bolha da internet, e hoje ela está mais presente do que nunca no design do dia a dia.
+
+---
+
+Fontes: [Don Norman, Substack](https://donnorman1.substack.com/p/refinement-or-containment) · [Documentação do kernel Linux (coding assistants)](https://docs.kernel.org/process/coding-assistants.html) · [Virtualization Review](https://virtualizationreview.com/articles/2026/07/16/linus-torvalds-says-linux-kernel-is-not-an-anti-ai-project.aspx) · [Robert C. Martin (Uncle Bob), X](https://x.com/unclebobmartin/status/2080257779395154409) · [Robert C. Martin (Uncle Bob), X, resposta sobre ferramentas determinísticas](https://x.com/unclebobmartin/status/2080392677753790875)
+
+---
+
+### 88% das empresas brasileiras não sabem o retorno financeiro da IA
+URL: https://wildiney.com/articles/ia-retorno-financeiro-totvs-mit-sloan/
+Date: 2026-10-27
+Description: 80% das empresas brasileiras usam ou testam IA, mas 88% não sabem o retorno. Só 8% a integram ao ERP, o fator mais decisivo segundo o estudo.
+
+80% das empresas brasileiras testam ou usam IA de alguma forma, mas 88% não sabem que retorno financeiro a IA traz. São respostas a perguntas diferentes do mesmo estudo da MIT SMR Brasil, encomendado pela TOTVS e conduzido pela CNEX com 583 profissionais de empresas de diversos portes, por isso a soma passa de 100%.
+
+Com 80% testando ou usando, a IA parece já fazer parte da empresa. Será? Só 7% a levam ao centro do negócio e 86% não medem quanto gastam com ela. Apenas 8% integram a IA de forma ampla aos sistemas de gestão (ERP), fator que o estudo aponta como o mais decisivo para o sucesso. Alex Meincheim, CEO da UpFlux, parceira da TOTVS, disse à Times Brasil, durante o Universo TOTVS, que na maioria das empresas a IA ainda está no nível da pessoa física.
+
+O ganho no nível individual é de quem usa, em tarefas como escrever e-mail ou montar apresentação. No nível da empresa, ele aparece em um número da operação, como a economia em compras que Meincheim deu de exemplo. Com 88% sem saber o retorno, vale ligar cada uso da IA a um número da operação, para que o ganho comece a aparecer nos números da empresa.
+
+---
+
+Fontes: [Forbes Brasil](https://forbes.com.br/forbes-tech/2026/10/ia-chega-a-80-das-empresas-brasileiras-mas-so-7-usa-no-centro-do-negocio/) · [Times Brasil (Licenciado Exclusivo CNBC)](https://timesbrasil.com.br/empresas-e-negocios/ia-precisa-sair-do-cpf-e-gerar-resultado-no-cnpj/)
+
+---
+
 ### A chave Pix mais difícil de lembrar é a mais cadastrada
 URL: https://wildiney.com/articles/pix-chave-aleatoria-cadastro-nao-preferencia/
-Date: 2026-10-20
+Date: 2026-10-22
 Description: A chave aleatória é 52,3% das chaves Pix, mas o dado não mostra preferência: cada pessoa tem em média cerca de seis chaves, e só três tipos são limitados.
 
 Ninguém decora uma chave Pix aleatória, uma sequência de letras e números sem sentido, e mesmo assim ela é o tipo mais cadastrado: 526,8 milhões das 1,008 bilhão de chaves, ou 52,3%, segundo o Tecnoblog com dados do Banco Central.
@@ -92,7 +252,7 @@ Fontes: [Tecnoblog](https://tecnoblog.net/noticias/brasileiros-ja-criaram-1-bilh
 
 ### A etapa que organizar melhor não é suficiente
 URL: https://wildiney.com/articles/ia-generativa-etapa-que-organizar-nao-resolve/
-Date: 2026-10-15
+Date: 2026-10-20
 Description: A Renner usa IA para fotografar produtos infantis. Pela teoria das restrições, só vale investir em IA na etapa em que organizar melhor já não resolve.
 
 A Renner afirma que o uso de conteúdo com IA em escala aumentou em 60% o acesso aos produtos infantis. A ferramenta, desenvolvida internamente, substitui a participação de crianças e bebês em parte dos ensaios.
@@ -128,6 +288,27 @@ Fontes: [METR (paper, arXiv)](https://arxiv.org/html/2507.09089v2) · [METR (upd
 
 ---
 
+### O agente sobe de nível, mas a decisão nunca muda de dono
+URL: https://wildiney.com/articles/grab-escada-autonomia-analytics/
+Date: 2026-10-08
+Description: A Grab mediu quanto do trabalho de analytics era mecânico, colocou agentes nessas etapas e definiu quatro pontos que nunca delegam: métrica, premissa, causalidade, decisão.
+
+A Grab, superapp do sudeste asiático, mediu quanto do trabalho de um analista de dados era, de fato, análise.
+
+Em fevereiro, 44% dos chamados fechados pela equipe de analytics eram tarefas mecânicas: preparar dado, disparar alerta, escrever relatório. Depois de colocar agentes de IA nessas etapas, a empresa mediu de novo em junho. O número caiu para 30%.
+
+A Grab batizou os próprios degraus de autonomia, inspirada no conceito de cinco níveis que Dan Shapiro criou para código, sem herdar a numeração nem os nomes dele. No nível 2, o agente só sugere um gráfico ou uma primeira versão de consulta; no nível 5, quase todo autônomo. Em cada degrau, quatro pontos continuam sendo do analista: definição de métrica, premissa de negócio, interpretação causal, decisão final. A autonomia sobe degrau por degrau, e esses quatro pontos ficam onde estão. No nível 4, o agente já conduz o fluxo inteiro sozinho, da descoberta do dado até a publicação, e o humano volta a entrar quando o modelo aciona um gate, uma anomalia ou um dado sensível. São os pontos que não delegamos, em produto ou em analytics.
+
+O tempo de ciclo caiu 33%. Em um canal de Slack aberto para autoatendimento, a fatia de perguntas respondidas sem fila de analista subiu de 50% para 81% em consultas SQL e de 63% para 90% em pedidos de dado bruto. A equipe de analytics reinvestiu essa capacidade em análise mais profunda.
+
+A análise aprofundada acontece no gate do nível 4: o agente sinaliza, o humano decide. Em cada degrau da escada, a decisão final continua sendo nossa.
+
+---
+
+Fontes: [Grab Engineering Blog](https://engineering.grab.com/how-ai-is-transforming-analytics) · [InfoQ](https://www.infoq.com/news/2026/08/grab-ai-analytics-agents/)
+
+---
+
 ### A Aro desmontou completamente a própria operação de crédito antes de crescer
 URL: https://wildiney.com/articles/aro-carve-out-credito-conflito-interesse/
 Date: 2026-10-06
@@ -144,6 +325,27 @@ A Aro conseguiu fazer o carve-out sem quebrar a receita porque o modelo já cobr
 ---
 
 Fontes: [Exame](https://exame.com/negocios/primeiro-funcionario-do-nubank-criou-uma-ia-que-caca-credito-barato-e-cresceu-26-vezes-em-8-meses/) · [Startups](https://startups.com.br/negocios/fintech/para-a-aro-um-agente-de-ia-sera-seu-proximo-consultor-financeiro/)
+
+---
+
+### Visa, Mastercard e Ant alinharam a identidade dos agentes de IA
+URL: https://wildiney.com/articles/kya-identidade-agentes-ia-pagamentos/
+Date: 2026-10-01
+Description: O padrão Know Your Agent une três redes concorrentes, mas sem especificação publicada. Quase metade dos compradores ainda barra compra por indicação de IA.
+
+Visa, Mastercard e Ant International assinaram, em São Paulo, um padrão comum de identidade para agentes de IA que compram em nome de alguém. O nome é Know Your Agent, KYA.
+
+Três redes que competem pela mesma fatia de mercado concordaram em alinhar seus protocolos próprios: Visa Trusted Agent Protocol, Mastercard Verifiable Intent e Ant Agentic Mobile Protocol. Segundo o CIO da Ant International, Jiang-Ming Yang, um agente que já se registrou na Ant não precisa se registrar de novo na Visa ou na Mastercard. Isso reduz o cadastro duplicado entre redes concorrentes, item que cada uma normalmente resolve sozinha antes de conversar com as outras. McKinsey projeta 3 a 5 trilhões de dólares em comércio orquestrado por agentes até 2030, e esse tipo de fricção de integração era parte do que travava a escala desse número.
+
+Mas o anúncio não veio com especificação técnica, estrutura de governança nem prazo, segundo o próprio Forkast. Para quem decide onde a IA entra em um produto de pagamento, isso importa mais do que parece. É acordo entre executivos, sem especificação publicada que um time de engenharia consiga implementar. Resta aguardar.
+
+A pesquisa da Product.ai com 1.463 compradores americanos, de abril, mostra 14% confiando em recomendação de IA sem checar de novo, e 42% recusando comprar por indicação de IA acima de 25 dólares sem confirmar em outro lugar. Quase metade do mercado ainda barra a IA em uma faixa de preço baixa, e nenhum protocolo de identidade muda esse número sozinho.
+
+Confiança do consumidor se constrói transação por transação. Você já está pronto para um agente fazer suas compras?
+
+---
+
+Fontes: [Forkast](https://forkast.news/ant-international-visa-and-mastercard-agree-on-agent-identity-standard-now-comes-the-hard-part/) · [PYMNTS](https://www.pymnts.com/cybersecurity/2026/visa-mastercard-team-with-ant-know-your-agent-framework) · [Product.ai](https://product.ai/research/trust-in-ai-commerce-report/)
 
 ---
 
@@ -206,27 +408,6 @@ Fontes: [Security Leaders](https://securityleaders.com.br/seis-em-cada-dez-empre
 
 ---
 
-### Visa, Mastercard e Ant alinharam a identidade dos agentes de IA
-URL: https://wildiney.com/articles/kya-identidade-agentes-ia-pagamentos/
-Date: 2026-09-24
-Description: O padrão Know Your Agent une três redes concorrentes, mas sem especificação publicada. Quase metade dos compradores ainda barra compra por indicação de IA.
-
-Visa, Mastercard e Ant International assinaram, em São Paulo, um padrão comum de identidade para agentes de IA que compram em nome de alguém. O nome é Know Your Agent, KYA.
-
-Três redes que competem pela mesma fatia de mercado concordaram em alinhar seus protocolos próprios: Visa Trusted Agent Protocol, Mastercard Verifiable Intent e Ant Agentic Mobile Protocol. Segundo o CIO da Ant International, Jiang-Ming Yang, um agente que já se registrou na Ant não precisa se registrar de novo na Visa ou na Mastercard. Isso reduz o cadastro duplicado entre redes concorrentes, item que cada uma normalmente resolve sozinha antes de conversar com as outras. McKinsey projeta 3 a 5 trilhões de dólares em comércio orquestrado por agentes até 2030, e esse tipo de fricção de integração era parte do que travava a escala desse número.
-
-Mas o anúncio não veio com especificação técnica, estrutura de governança nem prazo, segundo o próprio Forkast. Para quem decide onde a IA entra em um produto de pagamento, isso importa mais do que parece. É acordo entre executivos, sem especificação publicada que um time de engenharia consiga implementar. Resta aguardar.
-
-A pesquisa da Product.ai com 1.463 compradores americanos, de abril, mostra 14% confiando em recomendação de IA sem checar de novo, e 42% recusando comprar por indicação de IA acima de 25 dólares sem confirmar em outro lugar. Quase metade do mercado ainda barra a IA em uma faixa de preço baixa, e nenhum protocolo de identidade muda esse número sozinho.
-
-Confiança do consumidor se constrói transação por transação. Você já está pronto para um agente fazer suas compras?
-
----
-
-Fontes: [Forkast](https://forkast.news/ant-international-visa-and-mastercard-agree-on-agent-identity-standard-now-comes-the-hard-part/) · [PYMNTS](https://www.pymnts.com/cybersecurity/2026/visa-mastercard-team-with-ant-know-your-agent-framework) · [Product.ai](https://product.ai/research/trust-in-ai-commerce-report/)
-
----
-
 ### O iFood treina IA com o comportamento de quem já é cliente
 URL: https://wildiney.com/articles/ifood-treina-ia-comportamento-cliente/
 Date: 2026-09-22
@@ -248,7 +429,7 @@ Fontes: [Forbes Brasil](https://forbes.com.br/forbes-money/2026/09/o-plano-de-r-
 
 ### O raio de dano de uma conta com agente
 URL: https://wildiney.com/articles/hacktron-openai-claude-raio-de-dano/
-Date: 2026-09-19
+Date: 2026-09-20
 Description: Três pesquisadores invadiram o repositório da OpenAI em 72 horas. O raio de dano de uma conta com agente é tudo o que está conectado a ela.
 
 Três pesquisadores da Hacktron AI invadiram o repositório interno da OpenAI em menos de 72 horas. A prova do acesso foi um pull request aberto na conta de um funcionário. "Somos só três caras com assinaturas do Claude e do Codex", disse o cofundador Mohan Pedhapati ao Wall Street Journal. A OpenAI corrigiu a falha cerca de 14 horas depois do relatório e pagou US$ 6.500 de recompensa.
@@ -260,25 +441,6 @@ O raio de dano de uma conta com agente é tudo o que está conectado a ela. O pr
 ---
 
 Fontes: [Fortune](https://fortune.com/2026/09/18/open-ai-hacked-anthropic-claude-source-code-6500-reward/) · [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/hackers-breach-openai-using-claude-tools-gaining-access-to-employee-accounts-and-the-companys-internal-codebase-initiating-a-harmless-pull-request-as-proof-of-the-hack) · [The Register](https://www.theregister.com/security/2026/09/18/researchers-used-claude-to-hack-openai-employees-chatgpt-accounts/5297517) · [Hacktron AI](https://www.hacktron.ai/blog/hacking-openai)
-
----
-
-### A Alibaba te ouviu
-URL: https://wildiney.com/articles/alibaba-te-ouviu-audio-fingerprinting/
-Date: 2026-09-10
-Description: Um desenvolvedor descobriu que o AliExpress executava fingerprinting de áudio silencioso em todos os visitantes. O efeito colateral: o grafo de áudio cortava a reprodução Bluetooth.
-
-Matt Callaghan reparou que os fones Bluetooth paravam de tocar áudio do celular toda vez que abria uma aba do AliExpress, mesmo sem vídeo ou som audível na página (som audível parece redundante, mas é esse o grande detalhe de toda a história). Fechar a aba resolvia na hora, e foi isso que o levou a abrir o código.
-
-Ele encontrou dois scripts, collina.js e fireyejs.js, associados ao stack antifraude da Alibaba. Os scripts montam um grafo de áudio silencioso que mede como o navegador processa o sinal e usa o resultado como impressão digital do dispositivo. O mesmo pacote coleta dados de tela e de WebGL, criptografa tudo e envia para os servidores da Alibaba. Em nenhum momento o visitante é informado sobre isso, e a medição não depende de suspeita alguma: acontece para todo mundo que abre a home, sem precisar de conta ou iniciar o processo de compra.
-
-A Alibaba escolheu cobrir cem por cento do tráfego em vez de acionar o fingerprinting só diante de sinal de risco, como IP suspeito ou tentativa repetida de login. A cobertura total mede todo visitante antes de qualquer indício de ameaça existir, e essa amplitude vazou para fora da tela: o grafo de áudio interferia no processamento de som do aparelho a ponto de cortar a reprodução Bluetooth em qualquer visitante. Um efeito colateral audível expôs uma coleta pensada para ser silenciosa.
-
-A coleta em si não surpreende, várias plataformas de comércio fazem algo parecido, inovam toda vez que surge uma proibição ou obstáculo. Mas isso é uma escolha, eles devem ter pesado o custo de deixar uma fraude passar, se essa era realmente a intenção, e o custo de ser descoberta.
-
----
-
-Fontes: [Matt Callaghan (Laserphile)](https://blog.laserphile.com/2026/08/aliexpress-webpage-keeping-multipoint.html) · [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/aliexpress-allegedly-uses-your-browsers-audio-system-to-fingerprint-your-pc-hidden-code-runs-even-when-no-sound-is-playing) · [Cybersecurity News](https://cybersecuritynews.com/aliexpress-webaudio-device-fingerprinting/)
 
 ---
 
@@ -296,6 +458,25 @@ Trocar de modelo a cada lançamento vira dívida de engenharia recorrente sem re
 ---
 
 Fontes: [CNBC](https://www.cnbc.com/2026/09/06/meta-google-openai-anthropic-ai-model-fatigue.html) · [Value Add Pulse (Trace Cohen)](https://valueaddvc.com/pulse/openai-anthropic-model-fatigue-release-cadence-2026)
+
+---
+
+### A Alibaba te ouviu
+URL: https://wildiney.com/articles/alibaba-te-ouviu-audio-fingerprinting/
+Date: 2026-09-08
+Description: Um desenvolvedor descobriu que o AliExpress executava fingerprinting de áudio silencioso em todos os visitantes. O efeito colateral: o grafo de áudio cortava a reprodução Bluetooth.
+
+Matt Callaghan reparou que os fones Bluetooth paravam de tocar áudio do celular toda vez que abria uma aba do AliExpress, mesmo sem vídeo ou som audível na página (som audível parece redundante, mas é esse o grande detalhe de toda a história). Fechar a aba resolvia na hora, e foi isso que o levou a abrir o código.
+
+Ele encontrou dois scripts, collina.js e fireyejs.js, associados ao stack antifraude da Alibaba. Os scripts montam um grafo de áudio silencioso que mede como o navegador processa o sinal e usa o resultado como impressão digital do dispositivo. O mesmo pacote coleta dados de tela e de WebGL, criptografa tudo e envia para os servidores da Alibaba. Em nenhum momento o visitante é informado sobre isso, e a medição não depende de suspeita alguma: acontece para todo mundo que abre a home, sem precisar de conta ou iniciar o processo de compra.
+
+A Alibaba escolheu cobrir cem por cento do tráfego em vez de acionar o fingerprinting só diante de sinal de risco, como IP suspeito ou tentativa repetida de login. A cobertura total mede todo visitante antes de qualquer indício de ameaça existir, e essa amplitude vazou para fora da tela: o grafo de áudio interferia no processamento de som do aparelho a ponto de cortar a reprodução Bluetooth em qualquer visitante. Um efeito colateral audível expôs uma coleta pensada para ser silenciosa.
+
+A coleta em si não surpreende, várias plataformas de comércio fazem algo parecido, inovam toda vez que surge uma proibição ou obstáculo. Mas isso é uma escolha, eles devem ter pesado o custo de deixar uma fraude passar, se essa era realmente a intenção, e o custo de ser descoberta.
+
+---
+
+Fontes: [Matt Callaghan (Laserphile)](https://blog.laserphile.com/2026/08/aliexpress-webpage-keeping-multipoint.html) · [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/aliexpress-allegedly-uses-your-browsers-audio-system-to-fingerprint-your-pc-hidden-code-runs-even-when-no-sound-is-playing) · [Cybersecurity News](https://cybersecuritynews.com/aliexpress-webaudio-device-fingerprinting/)
 
 ---
 
@@ -412,27 +593,6 @@ Fontes: [Anthropic](https://www.anthropic.com/news/alberta-government-claude-cyb
 
 ---
 
-### O agente sobe de nível, mas a decisão nunca muda de dono
-URL: https://wildiney.com/articles/grab-escada-autonomia-analytics/
-Date: 2026-08-20
-Description: A Grab mediu quanto do trabalho de analytics era mecânico, colocou agentes nessas etapas e definiu quatro pontos que nunca delegam: métrica, premissa, causalidade, decisão.
-
-A Grab, superapp do sudeste asiático, mediu quanto do trabalho de um analista de dados era, de fato, análise.
-
-Em fevereiro, 44% dos chamados fechados pela equipe de analytics eram tarefas mecânicas: preparar dado, disparar alerta, escrever relatório. Depois de colocar agentes de IA nessas etapas, a empresa mediu de novo em junho. O número caiu para 30%.
-
-A Grab batizou os próprios degraus de autonomia, inspirada no conceito de cinco níveis que Dan Shapiro criou para código, sem herdar a numeração nem os nomes dele. No nível 2, o agente só sugere um gráfico ou uma primeira versão de consulta; no nível 5, quase todo autônomo. Em cada degrau, quatro pontos continuam sendo do analista: definição de métrica, premissa de negócio, interpretação causal, decisão final. A autonomia sobe degrau por degrau, e esses quatro pontos ficam onde estão. No nível 4, o agente já conduz o fluxo inteiro sozinho, da descoberta do dado até a publicação, e o humano volta a entrar quando o modelo aciona um gate, uma anomalia ou um dado sensível. São os pontos que não delegamos, em produto ou em analytics.
-
-O tempo de ciclo caiu 33%. Em um canal de Slack aberto para autoatendimento, a fatia de perguntas respondidas sem fila de analista subiu de 50% para 81% em consultas SQL e de 63% para 90% em pedidos de dado bruto. A equipe de analytics reinvestiu essa capacidade em análise mais profunda.
-
-A análise aprofundada acontece no gate do nível 4: o agente sinaliza, o humano decide. Em cada degrau da escada, a decisão final continua sendo nossa.
-
----
-
-Fontes: [Grab Engineering Blog](https://engineering.grab.com/how-ai-is-transforming-analytics) · [InfoQ](https://www.infoq.com/news/2026/08/grab-ai-analytics-agents/)
-
----
-
 ### 27 mil agentes de IA, 200 que importavam
 URL: https://wildiney.com/articles/ifood-27-mil-agentes-metrica/
 Date: 2026-08-18
@@ -502,7 +662,7 @@ Fontes: [The Rio Times](https://www.riotimesonline.com/nubank-itau-top-a-new-art
 
 ### O dado que sabota sua decisão de produto
 URL: https://wildiney.com/articles/dado-que-sabota-decisao-produto/
-Date: 2026-08-02
+Date: 2026-08-04
 Description: 29% dos funcionários admitem ter sabotado a estratégia de IA da própria empresa. O que isso faz com sua pesquisa de satisfação e seus testes de feature.
 
 Testaram uma nova feature por duas semanas. Quase toda avaliação recebeu nota mediana, nem boa o bastante pra aprovar, nem ruim o bastante pra levantar suspeita. A feature foi descartada, mas será que deveria?
@@ -701,6 +861,29 @@ Fontes: [IBGE](https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agenc
 
 ---
 
+### A embalagem ficou igual para todo mundo
+URL: https://wildiney.com/articles/embalagem-ficou-igual-para-todo-mundo/
+Date: 2026-07-02
+Description: A IA democratizou a camada visual dos produtos. Se o visual deixou de ser diferencial, o que separa um produto do outro é o que o template nunca entrega: a decisão do que não colocar na tela.
+
+Existem lojas de chocolate onde as pessoas compram sem nem experimentar o produto. A embalagem já promete qualidade antes da primeira mordida.
+
+Interfaces funcionam da mesma forma. A percepção de um produto bom começa pela aparência, pela consistência visual, pela sensação de que alguém cuidou de cada detalhe.
+
+O problema é que a IA acaba de democratizar exatamente essa camada.
+
+Hoje qualquer produto pode ter uma interface refinada em horas. Templates bem construídos, paletas consistentes, tipografia cuidadosa, tudo isso acessível sem um designer sênior, sem um design system maduro, sem anos de iteração.
+
+O resultado é que tudo está começando a se parecer. E aqui está o paradoxo que quase ninguém nomeia: interfaces mais parecidas podem ser mais fáceis de usar. Padrões familiares reduzem a curva de aprendizado, eliminam fricção, aceleram a adoção.
+
+Mas se o visual deixou de ser diferencial, o que separa um produto do outro?
+
+A resposta sempre esteve na camada que o template nunca entrega: a decisão de o que não colocar na tela. O fluxo que ninguém nota porque nunca trava. A hierarquia de informação que guia sem aparecer. A coerência que se mantém quando o produto cresce e a pressão para adicionar funcionalidades aumenta.
+
+A embalagem ficou igual para todo mundo. O que há dentro ainda é responsabilidade de quem sabe decidir.
+
+---
+
 ### Restrição sem teoria de demanda
 URL: https://wildiney.com/articles/restricao-sem-teoria-de-demanda/
 Date: 2026-06-30
@@ -726,7 +909,7 @@ Fontes: [TechCrunch](https://techcrunch.com/2026/06/27/asian-ai-startups-launch-
 
 ### 25 anos e o que a IA não replica
 URL: https://wildiney.com/articles/25-anos-o-que-ia-nao-replica/
-Date: 2026-06-24
+Date: 2026-06-25
 Description: IA comprimiu a camada de entendimento que era exigida para produzir um bom design. O que resta é ocupar o espaço que ela ainda não mapeou.
 
 Quando comecei na área de design, as ferramentas não entregavam os efeitos prontos. Fazer uma sombra realista exigia entender como a luz funciona de verdade: direção, temperatura, como vai decaindo. Eram múltiplas camadas no Photoshop, cada uma tratando um aspecto diferente do comportamento da luz. Para animação, era o mesmo: os princípios de squash e stretch vinham da física dos objetos em movimento, não de um prompt. Física estava na grade obrigatória do meu primeiro ano de faculdade por um motivo.
@@ -793,26 +976,9 @@ Fontes: [Tecnoblog](https://tecnoblog.net/noticias/rio-lanca-modelo-de-ia-sofre-
 
 ---
 
-### Quando privacidade vira especificação de produto
-URL: https://wildiney.com/articles/quando-privacidade-vira-especificacao-de-produto/
-Date: 2026-06-09
-Description: Na WWDC, a Apple publicou um white paper técnico descrevendo exatamente o que fica no dispositivo e o que vai ao Google. É o que separa uma promessa de privacidade de uma especificação verificável.
-
-Quando você pergunta para o Siri AI qual restaurante fica mais perto do trabalho, a resposta vem do iPhone. Quando você manda o contrato de três páginas para analisar, a resposta vem do Google.
-
-A Apple não usou exatamente essas palavras ontem na WWDC, mas publicou um white paper técnico descrevendo a arquitetura: três níveis de processamento, com as tarefas mais complexas roteadas para os servidores do Google Gemini, num acordo de 1 bilhão de dólares por ano.
-
-Craig Federighi subiu no palco e afirmou que "privacidade em IA é inegociável". Nesse white paper estão os detalhes: quais requisições ficam no dispositivo, quais vão para o Private Cloud Compute, quais chegam ao Google. Pesquisadores independentes podem auditar cada camada. A anonimização e tokenização estão descritas com precisão técnica.
-
-Publicar esse nível de detalhe técnico antes do press release é o que transforma uma promessa de privacidade numa especificação de produto. Quem pode verificar, quando e com quais instrumentos define se a promessa tem peso real.
-
-A maior aposta da Apple nesta semana vai além do iOS 27 e da Siri repaginada: num mercado onde todo concorrente já perdeu credibilidade sobre privacidade, a hipótese é que transparência com especificidade pode virar diferencial competitivo real.
-
----
-
 ### Acessibilidade não é checklist
 URL: https://wildiney.com/articles/acessibilidade-nao-e-checklist/
-Date: 2026-05-26
+Date: 2026-06-17
 Description: O Google Research prototipou interfaces que se adaptam em tempo real ao comportamento do usuário, sem menus de acessibilidade. Para times de produto, isso muda o que suportar leitores de tela significa no roadmap.
 
 Imagine que você abre um app e, sem nenhuma configuração prévia, ele adapta o layout ao seu ritmo, descreve em áudio o gráfico que acabou de aparecer na tela e reformata o documento para facilitar a leitura. Seria excelente se algo assim existisse, não é?
@@ -835,26 +1001,70 @@ Fontes: [Google Research](https://blog.google/company-news/outreach-and-initiati
 
 ---
 
-### A embalagem ficou igual para todo mundo
-URL: https://wildiney.com/articles/embalagem-ficou-igual-para-todo-mundo/
-Date: 2026-05-19
-Description: A IA democratizou a camada visual dos produtos. Se o visual deixou de ser diferencial, o que separa um produto do outro é o que o template nunca entrega: a decisão do que não colocar na tela.
+### Quando privacidade vira especificação de produto
+URL: https://wildiney.com/articles/quando-privacidade-vira-especificacao-de-produto/
+Date: 2026-06-09
+Description: Na WWDC, a Apple publicou um white paper técnico descrevendo exatamente o que fica no dispositivo e o que vai ao Google. É o que separa uma promessa de privacidade de uma especificação verificável.
 
-Existem lojas de chocolate onde as pessoas compram sem nem experimentar o produto. A embalagem já promete qualidade antes da primeira mordida.
+Quando você pergunta para o Siri AI qual restaurante fica mais perto do trabalho, a resposta vem do iPhone. Quando você manda o contrato de três páginas para analisar, a resposta vem do Google.
 
-Interfaces funcionam da mesma forma. A percepção de um produto bom começa pela aparência, pela consistência visual, pela sensação de que alguém cuidou de cada detalhe.
+A Apple não usou exatamente essas palavras ontem na WWDC, mas publicou um white paper técnico descrevendo a arquitetura: três níveis de processamento, com as tarefas mais complexas roteadas para os servidores do Google Gemini, num acordo de 1 bilhão de dólares por ano.
 
-O problema é que a IA acaba de democratizar exatamente essa camada.
+Craig Federighi subiu no palco e afirmou que "privacidade em IA é inegociável". Nesse white paper estão os detalhes: quais requisições ficam no dispositivo, quais vão para o Private Cloud Compute, quais chegam ao Google. Pesquisadores independentes podem auditar cada camada. A anonimização e tokenização estão descritas com precisão técnica.
 
-Hoje qualquer produto pode ter uma interface refinada em horas. Templates bem construídos, paletas consistentes, tipografia cuidadosa, tudo isso acessível sem um designer sênior, sem um design system maduro, sem anos de iteração.
+Publicar esse nível de detalhe técnico antes do press release é o que transforma uma promessa de privacidade numa especificação de produto. Quem pode verificar, quando e com quais instrumentos define se a promessa tem peso real.
 
-O resultado é que tudo está começando a se parecer. E aqui está o paradoxo que quase ninguém nomeia: interfaces mais parecidas podem ser mais fáceis de usar. Padrões familiares reduzem a curva de aprendizado, eliminam fricção, aceleram a adoção.
+A maior aposta da Apple nesta semana vai além do iOS 27 e da Siri repaginada: num mercado onde todo concorrente já perdeu credibilidade sobre privacidade, a hipótese é que transparência com especificidade pode virar diferencial competitivo real.
 
-Mas se o visual deixou de ser diferencial, o que separa um produto do outro?
+---
 
-A resposta sempre esteve na camada que o template nunca entrega: a decisão de o que não colocar na tela. O fluxo que ninguém nota porque nunca trava. A hierarquia de informação que guia sem aparecer. A coerência que se mantém quando o produto cresce e a pressão para adicionar funcionalidades aumenta.
+### Duolingo e a métrica errada
+URL: https://wildiney.com/articles/duolingo-metrica-errada/
+Date: 2026-06-03
+Description: Mover uma métrica 2% ao mês parece irrelevante. No Duolingo, esse número valia cinco vezes mais impacto no crescimento do que qualquer outra variável. A descoberta veio de parar de empurrar o DAU e fazer outra pergunta.
 
-A embalagem ficou igual para todo mundo. O que há dentro ainda é responsabilidade de quem sabe decidir.
+Mover uma métrica 2% ao mês parece irrelevante. No Duolingo, esse número valia cinco vezes mais impacto no crescimento do que qualquer outra variável que o time acompanhava.
+
+A descoberta veio de parar de empurrar o DAU diretamente e fazer outra pergunta: o que o move indiretamente?
+
+O DAU era grande demais, com variáveis demais e poucas alavancas identificáveis. Então construíram um modelo Markov que segmentou toda a base em sete estados de engajamento e monitorou as taxas de transição entre eles.
+
+A métrica que o modelo identificou como principal alavanca foi o CURR, a retenção dos usuários que já estavam ativos. Criaram um time dedicado só a mover esse número. Em quatro anos, ele subiu 21%, o churn dos melhores usuários caiu 40% e o DAU cresceu 4,5x.
+
+Antes dos acertos, dois erros que ensinam mais.
+
+Tentaram copiar o contador de movimentos do Gardenscapes, que consumiu meses de trabalho e gerou resultado neutro. A mecânica funcionava no jogo porque cada jogada era estratégica. No Duolingo, você sabe a resposta ou não sabe, então o contador era só ruído. Depois, referral igual ao Uber, que excluía exatamente quem mais refere: os usuários que já tinham o plano premium.
+
+O ex-CPO Jorge Mazal documentou a lição: adapte quando adotar. Antes de copiar uma feature, entenda por que ela funciona naquele contexto.
+
+O que veio depois funcionou porque o time entendeu os mecanismos antes de copiar as formas. Leaderboards exploram comparação social: competir com alguém de engajamento parecido retém mais do que competir com amigos que já pararam de usar o produto. O streak capitaliza aversão à perda, com o peso psicológico de perder 100 dias de histórico crescendo a cada dia que passa. As notificações foram otimizadas com restrição deliberada de volume e ajustes de timing, copy e localização que aplicam reforço variável sem destruir o canal.
+
+Em 2023, 90% dos usuários ativos já estavam no mesmo segmento. A métrica que tinha salvado o crescimento virou um novo monolito, grande demais para mover, e o ciclo recomeçou.
+
+Toda métrica que funciona carrega uma data de vencimento. O que força a decisão certa hoje pode estar cobrindo o problema errado amanhã.
+
+---
+
+Fontes: [Jorge Mazal, Lenny's Newsletter](https://www.lennysnewsletter.com/p/how-duolingo-reignited-user-growth) · [Erin Gustafson, Duolingo Blog](https://blog.duolingo.com/growth-model-duolingo/)
+
+---
+
+### Quem decidiu dar esse acesso?
+URL: https://wildiney.com/articles/quem-decidiu-dar-esse-acesso/
+Date: 2026-05-27
+Description: Funcionários compartilham documentos sensíveis com modelos de IA sem avaliar o risco. Quase nenhum desses acessos foi avaliado como tal porque a pessoa não estava pensando em segurança, estava pensando em não ficar obsoleta.
+
+Antes você analisava quem pedia seu telefone. Para que essa pessoa quer meu contato? Eu quero atender essa ligação? Hoje, qualquer um pede o WhatsApp e, anota aí: 9... . O número é o mesmo, o risco de expor seu contato a um estranho também, mas o custo de hesitar ficou alto demais.
+
+Nas empresas, o mesmo mecanismo está sendo usado. O funcionário processa o relatório de concorrência num chat porque precisava de um resumo rápido, carrega a proposta comercial para formatar o texto, joga as especificações de produto para extrair os próximos passos. A mesma pessoa que não mostraria esses documentos para o colega sentado ao lado acabou de compartilhar com um modelo cujas regras de treinamento ela nunca leu.
+
+A propósito, cada plataforma tem a sua política: algumas usam seus inputs por padrão, a não ser que você desative a opção; outras só usam se você autorizar, mas a maior parte dos usuários nunca leem as letras miúdas. E a maior parte das empresas também não sabe que seus funcionários estão fazendo esse esforço por elas. Será mesmo? Ou será que abertamente decidiram fechar os olhos na esperança de um resultado melhor?
+
+O dado que fica de fora: 96% das pequenas empresas brasileiras conhecem IA generativa, mas apenas 15% usam com frequência (Sebrae, 2025). A sensação de estar ficando para trás não reflete o mercado, reflete uma indústria que lucra mantendo essa sensação viva. Pesquisadores chamam de FOO, Fear of Obsolescence, que se distingue do FOMO porque não está ligado a nenhuma oportunidade específica, mas ao medo permanente de se tornar irrelevante como profissional. Ele distorce a comparação porque você enxerga o resultado dos seus colegas mas nunca o processo.
+
+Quase nenhum desses acessos foi avaliado como risco porque a pessoa que deu acesso não estava pensando em segurança, estava pensando em não ficar parada no tempo e se mostrar produtiva.
+
+A pergunta que falta antes do próximo upload: isso foi uma decisão, ou o medo de ficar obsoleto decidiu por você?
 
 ---
 
@@ -891,56 +1101,6 @@ A Prompt API segue a mesma lógica: o Chrome agora permite que páginas web envi
 O detalhe que está escapando é que usar a Prompt API exige aceitar a Generative AI Prohibited Uses Policy do Google. O modelo fica no dispositivo do usuário, mas as regras de conteúdo ficam com o Google, sem que o usuário tenha assinado nada.
 
 Para quem constrói produtos, a questão não é se isso vai virar padrão, porque o histórico sugere que vai. A questão é quando você vai decidir o que fazer com uma camada que já está entre o seu produto e o seu usuário, mesmo sem ter pedido por ela.
-
----
-
-### Quem decidiu dar esse acesso?
-URL: https://wildiney.com/articles/quem-decidiu-dar-esse-acesso/
-Date: 2026-05-12
-Description: Funcionários compartilham documentos sensíveis com modelos de IA sem avaliar o risco. Quase nenhum desses acessos foi avaliado como tal porque a pessoa não estava pensando em segurança, estava pensando em não ficar obsoleta.
-
-Antes você analisava quem pedia seu telefone. Para que essa pessoa quer meu contato? Eu quero atender essa ligação? Hoje, qualquer um pede o WhatsApp e, anota aí: 9... . O número é o mesmo, o risco de expor seu contato a um estranho também, mas o custo de hesitar ficou alto demais.
-
-Nas empresas, o mesmo mecanismo está sendo usado. O funcionário processa o relatório de concorrência num chat porque precisava de um resumo rápido, carrega a proposta comercial para formatar o texto, joga as especificações de produto para extrair os próximos passos. A mesma pessoa que não mostraria esses documentos para o colega sentado ao lado acabou de compartilhar com um modelo cujas regras de treinamento ela nunca leu.
-
-A propósito, cada plataforma tem a sua política: algumas usam seus inputs por padrão, a não ser que você desative a opção; outras só usam se você autorizar, mas a maior parte dos usuários nunca leem as letras miúdas. E a maior parte das empresas também não sabe que seus funcionários estão fazendo esse esforço por elas. Será mesmo? Ou será que abertamente decidiram fechar os olhos na esperança de um resultado melhor?
-
-O dado que fica de fora: 96% das pequenas empresas brasileiras conhecem IA generativa, mas apenas 15% usam com frequência (Sebrae, 2025). A sensação de estar ficando para trás não reflete o mercado, reflete uma indústria que lucra mantendo essa sensação viva. Pesquisadores chamam de FOO, Fear of Obsolescence, que se distingue do FOMO porque não está ligado a nenhuma oportunidade específica, mas ao medo permanente de se tornar irrelevante como profissional. Ele distorce a comparação porque você enxerga o resultado dos seus colegas mas nunca o processo.
-
-Quase nenhum desses acessos foi avaliado como risco porque a pessoa que deu acesso não estava pensando em segurança, estava pensando em não ficar parada no tempo e se mostrar produtiva.
-
-A pergunta que falta antes do próximo upload: isso foi uma decisão, ou o medo de ficar obsoleto decidiu por você?
-
----
-
-### Duolingo e a métrica errada
-URL: https://wildiney.com/articles/duolingo-metrica-errada/
-Date: 2026-05-05
-Description: Mover uma métrica 2% ao mês parece irrelevante. No Duolingo, esse número valia cinco vezes mais impacto no crescimento do que qualquer outra variável. A descoberta veio de parar de empurrar o DAU e fazer outra pergunta.
-
-Mover uma métrica 2% ao mês parece irrelevante. No Duolingo, esse número valia cinco vezes mais impacto no crescimento do que qualquer outra variável que o time acompanhava.
-
-A descoberta veio de parar de empurrar o DAU diretamente e fazer outra pergunta: o que o move indiretamente?
-
-O DAU era grande demais, com variáveis demais e poucas alavancas identificáveis. Então construíram um modelo Markov que segmentou toda a base em sete estados de engajamento e monitorou as taxas de transição entre eles.
-
-A métrica que o modelo identificou como principal alavanca foi o CURR, a retenção dos usuários que já estavam ativos. Criaram um time dedicado só a mover esse número. Em quatro anos, ele subiu 21%, o churn dos melhores usuários caiu 40% e o DAU cresceu 4,5x.
-
-Antes dos acertos, dois erros que ensinam mais.
-
-Tentaram copiar o contador de movimentos do Gardenscapes, que consumiu meses de trabalho e gerou resultado neutro. A mecânica funcionava no jogo porque cada jogada era estratégica. No Duolingo, você sabe a resposta ou não sabe, então o contador era só ruído. Depois, referral igual ao Uber, que excluía exatamente quem mais refere: os usuários que já tinham o plano premium.
-
-O ex-CPO Jorge Mazal documentou a lição: adapte quando adotar. Antes de copiar uma feature, entenda por que ela funciona naquele contexto.
-
-O que veio depois funcionou porque o time entendeu os mecanismos antes de copiar as formas. Leaderboards exploram comparação social: competir com alguém de engajamento parecido retém mais do que competir com amigos que já pararam de usar o produto. O streak capitaliza aversão à perda, com o peso psicológico de perder 100 dias de histórico crescendo a cada dia que passa. As notificações foram otimizadas com restrição deliberada de volume e ajustes de timing, copy e localização que aplicam reforço variável sem destruir o canal.
-
-Em 2023, 90% dos usuários ativos já estavam no mesmo segmento. A métrica que tinha salvado o crescimento virou um novo monolito, grande demais para mover, e o ciclo recomeçou.
-
-Toda métrica que funciona carrega uma data de vencimento. O que força a decisão certa hoje pode estar cobrindo o problema errado amanhã.
-
----
-
-Fontes: [Jorge Mazal, Lenny's Newsletter](https://www.lennysnewsletter.com/p/how-duolingo-reignited-user-growth) · [Erin Gustafson, Duolingo Blog](https://blog.duolingo.com/growth-model-duolingo/)
 
 ---
 
@@ -1023,7 +1183,7 @@ Fonte: <https://lnkd.in/d47mqUeE>
 
 ### Em 2025, a IA produziu mais texto do que toda a humanidade desde Gutenberg
 URL: https://wildiney.com/articles/ia-produziu-mais-texto-que-humanidade/
-Date: 2026-04-07
+Date: 2026-04-08
 Description: O custo de produzir achismo com formato de pesquisa caiu a zero. Para quem trabalha com produto, isso muda o peso que você pode dar a uma análise sem verificar de onde ela veio.
 
 O dado é de Brett Winton, Chief Futurist da ARK Invest, publicado no X em 26 de março. Dois gráficos: produção anual, onde a linha da IA cruza a humana em 2025, e volume acumulado, onde a projeção é superar 500 anos de escrita humana ainda nesta década.
@@ -1225,7 +1385,7 @@ User-friendly continua sendo obrigatório. Mas talvez estejamos entrando em uma 
 
 ### Aumento do uso de IA no trabalho
 URL: https://wildiney.com/articles/aumento-do-uso-de-ia-no-trabalho/
-Date: 2026-02-17
+Date: 2026-02-18
 Description: Maturidade não está em usar mais IA. Está em saber onde usar, por que usar e quanto isso realmente entrega de valor — sem confundir velocidade com avanço.
 
 Todo mundo está comemorando que o uso de IA no trabalho cresceu. A pergunta que quase ninguém faz é: **cresceu para fazer o quê?**
@@ -1455,7 +1615,7 @@ Year: 2022–2025
 
 ## Contexto
 
-Liderei o redesign completo do aplicativo do Programa Bolsa Família, um dos principais canais de autoatendimento entre o Governo Federal e mais de 14 milhões de famílias beneficiárias em todo o país. O app permite acompanhar o status do benefício, consultar calendários de pagamento, rastrear o cartão e realizar ações como bloqueio e desbloqueio. Antes do redesenho, o aplicativo enfrentava problemas de acessibilidade, navegação pouco clara e interface desalinhada à identidade institucional do Ministério do Desenvolvimento e Assistência Social.
+Liderei o redesign completo do aplicativo do Programa Bolsa Família, um dos principais canais de autoatendimento entre o Governo Federal e mais de 18 milhões de famílias beneficiárias em todo o país. O app permite acompanhar o status do benefício, consultar calendários de pagamento, rastrear o cartão e realizar ações como bloqueio e desbloqueio. Antes do redesenho, o aplicativo enfrentava problemas de acessibilidade, navegação pouco clara e interface desalinhada à identidade institucional do Ministério do Desenvolvimento e Assistência Social.
 
 No mesmo período, atuei no projeto de Open Finance da Caixa Econômica Federal, atendendo às demandas obrigatórias do Banco Central e garantindo conformidade regulatória e integração dos sistemas financeiros.
 
@@ -1464,7 +1624,7 @@ Em ambos os projetos, trabalhei estrategicamente junto a produto, design e tecno
 ## Desafios
 
 - Redesenhar a experiência de um app de escala nacional, com usuários de diferentes níveis de letramento digital
-- Garantir conformidade com os critérios WCAG 2.1 AA em todas as telas e fluxos
+- Garantir conformidade com as diretrizes WCAG em todas as telas e fluxos
 - Alinhar a interface à identidade institucional do Ministério e às diretrizes atualizadas do programa
 - Engajar diferentes stakeholders (governo, desenvolvimento, acessibilidade) em um processo colaborativo e transparente
 - Criar e implementar um design system reutilizável, escalável e acessível adotado pelo time de desenvolvimento
@@ -1490,7 +1650,7 @@ Em ambos os projetos, trabalhei estrategicamente junto a produto, design e tecno
 
 **Service blueprint:** mapeamento de APIs e serviços envolvidos para garantir uma experiência técnica e funcional robusta.
 
-**Acessibilidade digital:** projeto conduzido seguindo as diretrizes WCAG 2.1 AA, com validações junto ao time especializado em todas as etapas.
+**Acessibilidade digital:** projeto conduzido seguindo as diretrizes WCAG, com validações junto ao time especializado em todas as etapas.
 
 ## Soluções
 
@@ -1510,7 +1670,7 @@ Em ambos os projetos, trabalhei estrategicamente junto a produto, design e tecno
 
 **Estratégia & Métricas:** OKRs, North Star Metric, KPI Dashboards
 
-**Acessibilidade:** Inclusive Design, WCAG 2.1 AA
+**Acessibilidade:** Inclusive Design, WCAG
 
 **Stakeholders & Comunicação:** Stakeholder Mapping, RACI Matrix
 
@@ -1524,8 +1684,8 @@ Em ambos os projetos, trabalhei estrategicamente junto a produto, design e tecno
 
 ## Resultados
 
-- App redesenhado com experiência mais intuitiva, clara e acessível para mais de 14 milhões de beneficiários
-- Conformidade com os critérios WCAG 2.1 AA garantida em todos os fluxos
+- App redesenhado com experiência mais intuitiva, clara e acessível para as mais de 18 milhões de famílias atendidas pelo programa
+- Conformidade com as diretrizes WCAG garantida em todos os fluxos
 - Maior independência do cidadão para acompanhar e entender seus benefícios
 - Design system implementado como referência para a evolução contínua do app
 - Time interno mais alinhado e capacitado para sustentar as próximas iterações
