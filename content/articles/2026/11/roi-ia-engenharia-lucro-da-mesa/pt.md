@@ -1,6 +1,6 @@
 ---
 title: "Enquanto há lucro, há tokens"
-date: "2026-10-22"
+date: "2026-11-03"
 description: "Uma empresa de trading foi de US$ 500 mil a US$ 8 milhões por mês em IA sem pedir retorno. Nas outras, a contagem de pull requests ainda não mostra ROI."
 tags: ["ROI de IA", "métricas", "pull request", "engenharia de software", "estratégia de produto"]
 thumbnail: "/images/articles/roi-ia-engenharia-lucro-da-mesa/cover.webp"

@@ -1,6 +1,6 @@
 ---
 title: "La clave Pix más difícil de recordar es la más registrada"
-date: "2026-10-20"
+date: "2026-10-22"
 description: "La clave aleatoria es el 52,3% de las claves Pix, pero el dato no muestra preferencia: cada persona tiene en promedio unas seis claves, y solo tres tipos son limitados."
 tags: ["Pix", "interpretación de datos", "Banco Central", "UX", "diseño de producto"]
 thumbnail: "/images/articles/pix-chave-aleatoria-cadastro-nao-preferencia/cover.webp"

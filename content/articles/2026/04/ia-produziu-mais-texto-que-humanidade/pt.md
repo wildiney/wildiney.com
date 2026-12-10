@@ -1,6 +1,6 @@
 ---
 title: "Em 2025, a IA produziu mais texto do que toda a humanidade desde Gutenberg"
-date: "2026-04-07"
+date: "2026-04-08"
 description: "O custo de produzir achismo com formato de pesquisa caiu a zero. Para quem trabalha com produto, isso muda o peso que você pode dar a uma análise sem verificar de onde ela veio."
 tags: ["inteligência artificial", "decisão", "dado", "produto", "rastreabilidade"]
 thumbnail: "/images/articles/ia-produziu-mais-texto-que-humanidade/cover.webp"

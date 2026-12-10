@@ -1,6 +1,6 @@
 ---
 title: "La IA del día a día"
-date: "2026-10-23"
+date: "2026-10-29"
 description: "Norman, Torvalds y Martin definen dónde queda la responsabilidad humana al usar IA. La conversación no es usarla o no, sino dónde, cuándo y cómo."
 tags: ["reglas de uso de la IA", "responsabilidad humana", "agentes de IA", "criterio de aceptación", "producto"]
 thumbnail: "/images/articles/a-ia-do-dia-a-dia/cover.webp"

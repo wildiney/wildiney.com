@@ -1,6 +1,6 @@
 ---
 title: "Quem decidiu dar esse acesso?"
-date: "2026-05-12"
+date: "2026-05-27"
 description: "Funcionários compartilham documentos sensíveis com modelos de IA sem avaliar o risco. Quase nenhum desses acessos foi avaliado como tal porque a pessoa não estava pensando em segurança, estava pensando em não ficar obsoleta."
 tags: ["inteligência artificial", "segurança", "produto", "comportamento", "decisão"]
 thumbnail: "/images/articles/quem-decidiu-dar-esse-acesso/cover.webp"

@@ -1,6 +1,6 @@
 ---
 title: "Who decided to grant that access?"
-date: "2026-05-12"
+date: "2026-05-27"
 description: "Employees share sensitive documents with AI models without assessing the risk. Almost none of these access decisions were evaluated as such — because the person wasn't thinking about security, they were thinking about not becoming obsolete."
 tags: ["artificial intelligence", "security", "product", "behavior", "decision"]
 thumbnail: "/images/articles/quem-decidiu-dar-esse-acesso/cover.webp"

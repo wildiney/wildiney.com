@@ -1,6 +1,6 @@
 ---
 title: "Everyday AI"
-date: "2026-10-23"
+date: "2026-10-29"
 description: "Norman, Torvalds and Martin each define where human responsibility sits when using AI. The conversation is not whether to use it, but where, when and how."
 tags: ["AI usage rules", "human accountability", "AI agents", "acceptance criteria", "product"]
 thumbnail: "/images/articles/a-ia-do-dia-a-dia/cover.webp"

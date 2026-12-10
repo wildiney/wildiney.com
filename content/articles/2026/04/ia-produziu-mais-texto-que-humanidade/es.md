@@ -1,6 +1,6 @@
 ---
 title: "En 2025, la IA produjo más texto que toda la humanidad desde Gutenberg"
-date: "2026-04-07"
+date: "2026-04-08"
 description: "El costo de producir especulación con formato de investigación cayó a cero. Para quienes trabajan en producto, esto cambia cuánto peso pueden darle a un análisis sin verificar de dónde proviene."
 tags: ["inteligencia artificial", "decisión", "dato", "producto", "trazabilidad"]
 thumbnail: "/images/articles/ia-produziu-mais-texto-que-humanidade/cover.webp"

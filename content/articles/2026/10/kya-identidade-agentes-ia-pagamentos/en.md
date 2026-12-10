@@ -1,6 +1,6 @@
 ---
 title: "Visa, Mastercard and Ant Aligned on AI Agent Identity"
-date: "2026-09-24"
+date: "2026-10-01"
 description: "The Know Your Agent standard unites three competing networks, but with no published spec. Almost half of buyers still block purchases made on AI recommendations."
 tags: ["artificial intelligence", "agentic commerce", "payments", "trust", "product strategy"]
 thumbnail: "/images/articles/kya-identidade-agentes-ia-pagamentos/cover.webp"

@@ -1,6 +1,6 @@
 ---
 title: "El 88% de las empresas brasileñas no sabe el retorno financiero de la IA"
-date: "2026-10-22"
+date: "2026-10-27"
 description: "El 80% de las empresas brasileñas usa o prueba IA, pero el 88% no conoce el retorno. Solo el 8% la integra al ERP, el factor más decisivo según el estudio."
 tags: ["inteligencia artificial", "métricas", "retorno financiero", "ERP", "TOTVS"]
 thumbnail: "/images/articles/ia-retorno-financeiro-totvs-mit-sloan/cover.webp"

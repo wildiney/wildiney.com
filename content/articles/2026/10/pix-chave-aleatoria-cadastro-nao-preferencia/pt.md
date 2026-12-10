@@ -1,6 +1,6 @@
 ---
 title: "A chave Pix mais difícil de lembrar é a mais cadastrada"
-date: "2026-10-20"
+date: "2026-10-22"
 description: "A chave aleatória é 52,3% das chaves Pix, mas o dado não mostra preferência: cada pessoa tem em média cerca de seis chaves, e só três tipos são limitados."
 tags: ["Pix", "interpretação de dados", "Banco Central", "UX", "design de produto"]
 thumbnail: "/images/articles/pix-chave-aleatoria-cadastro-nao-preferencia/cover.webp"

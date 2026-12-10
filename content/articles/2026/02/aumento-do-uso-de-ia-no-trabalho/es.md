@@ -1,6 +1,6 @@
 ---
 title: "El aumento del uso de IA en el trabajo"
-date: "2026-02-17"
+date: "2026-02-18"
 description: "La madurez no está en usar más IA. Está en saber dónde usarla, por qué usarla y cuánto valor realmente genera, sin confundir velocidad con avance."
 tags: ["inteligência artificial", "produtividade", "trabalho", "automação", "habilidades"]
 thumbnail: "/images/articles/aumento-do-uso-de-ia-no-trabalho/cover.webp"

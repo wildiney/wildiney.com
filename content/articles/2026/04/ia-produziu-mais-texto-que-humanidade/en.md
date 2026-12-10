@@ -1,6 +1,6 @@
 ---
 title: "In 2025, AI Produced More Text Than All of Humanity Has Written Since Gutenberg"
-date: "2026-04-07"
+date: "2026-04-08"
 description: "The cost of producing guesswork dressed as research has dropped to zero. For product people, this changes how much weight you can give any analysis without verifying where it came from."
 tags: ["artificial intelligence", "decision-making", "data", "product", "traceability"]
 thumbnail: "/images/articles/ia-produziu-mais-texto-que-humanidade/cover.webp"

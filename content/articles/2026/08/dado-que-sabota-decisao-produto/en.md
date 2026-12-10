@@ -1,6 +1,6 @@
 ---
 title: "The Data That Sabotages Your Product Decision"
-date: "2026-08-02"
+date: "2026-08-04"
 description: "29% of employees admit to sabotaging their company's AI strategy. What this does to your satisfaction surveys and feature tests."
 tags: ["artificial intelligence", "metrics", "decision", "leadership", "sabotage"]
 thumbnail: "/images/articles/dado-que-sabota-decisao-produto/cover.webp"

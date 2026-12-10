@@ -1,6 +1,6 @@
 ---
 title: "While There's Profit, There Are Tokens"
-date: "2026-10-22"
+date: "2026-11-03"
 description: "A trading firm went from $500K to $8M a month on AI without asking for returns. At other companies, pull request counts still don't show ROI."
 tags: ["AI ROI", "metrics", "pull request", "software engineering", "product strategy"]
 thumbnail: "/images/articles/roi-ia-engenharia-lucro-da-mesa/cover.webp"

@@ -1,6 +1,6 @@
 ---
 title: "The Stage Where Better Organization Is Not Enough"
-date: "2026-10-15"
+date: "2026-10-20"
 description: "Renner uses AI to photograph children's products. By the theory of constraints, AI is worth it only at the stage where better organization no longer solves it."
 tags: ["generative AI", "theory of constraints", "product strategy", "e-commerce", "Renner"]
 thumbnail: "/images/articles/ia-generativa-etapa-que-organizar-nao-resolve/cover.webp"

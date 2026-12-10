@@ -1,6 +1,6 @@
 ---
 title: "25 años y lo que la IA no replica"
-date: "2026-06-24"
+date: "2026-06-25"
 description: "La IA comprimió la capa de entendimiento que antes exigía hacer buen diseño. Lo que queda es ocupar el espacio que ella todavía no mapeó."
 tags: ["ia", "carrera", "experiencia", "toma de decisiones", "oficio"]
 thumbnail: "/images/articles/25-anos-o-que-ia-nao-replica/cover.webp"

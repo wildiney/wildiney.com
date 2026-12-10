@@ -1,6 +1,6 @@
 ---
 title: "O raio de dano de uma conta com agente"
-date: "2026-09-19"
+date: "2026-09-20"
 description: "Três pesquisadores invadiram o repositório da OpenAI em 72 horas. O raio de dano de uma conta com agente é tudo o que está conectado a ela."
 tags: ["agentes de IA", "segurança", "controle de acesso", "decisão", "Codex"]
 thumbnail: "/images/articles/hacktron-openai-claude-raio-de-dano/cover.webp"

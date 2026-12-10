@@ -1,6 +1,6 @@
 ---
 title: "25 anos e o que a IA não replica"
-date: "2026-06-24"
+date: "2026-06-25"
 description: "IA comprimiu a camada de entendimento que era exigida para produzir um bom design. O que resta é ocupar o espaço que ela ainda não mapeou."
 tags: ["ia", "carreira", "experiência", "decisão", "ofício"]
 thumbnail: "/images/articles/25-anos-o-que-ia-nao-replica/cover.webp"

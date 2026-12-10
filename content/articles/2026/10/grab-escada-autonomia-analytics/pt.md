@@ -1,6 +1,6 @@
 ---
 title: "O agente sobe de nível, mas a decisão nunca muda de dono"
-date: "2026-08-20"
+date: "2026-10-08"
 description: "A Grab mediu quanto do trabalho de analytics era mecânico, colocou agentes nessas etapas e definiu quatro pontos que nunca delegam: métrica, premissa, causalidade, decisão."
 tags: ["agentes de IA", "analytics", "autonomia", "decisão", "inteligência artificial"]
 thumbnail: "/images/articles/grab-escada-autonomia-analytics/cover.webp"

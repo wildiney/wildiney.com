@@ -1,6 +1,6 @@
 ---
 title: "Visa, Mastercard e Ant alinharam a identidade dos agentes de IA"
-date: "2026-09-24"
+date: "2026-10-01"
 description: "O padrão Know Your Agent une três redes concorrentes, mas sem especificação publicada. Quase metade dos compradores ainda barra compra por indicação de IA."
 tags: ["inteligência artificial", "comércio agêntico", "pagamentos", "confiança", "estratégia de produto"]
 thumbnail: "/images/articles/kya-identidade-agentes-ia-pagamentos/cover.webp"

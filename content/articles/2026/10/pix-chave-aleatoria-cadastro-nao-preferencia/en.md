@@ -1,6 +1,6 @@
 ---
 title: "The Hardest Pix Key to Remember Is the Most Registered One"
-date: "2026-10-20"
+date: "2026-10-22"
 description: "Random keys are 52.3% of Pix keys, but the data doesn't show preference: each person holds about six keys on average, and only three types are limited."
 tags: ["Pix", "data interpretation", "Banco Central", "UX", "product design"]
 thumbnail: "/images/articles/pix-chave-aleatoria-cadastro-nao-preferencia/cover.webp"

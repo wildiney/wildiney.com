@@ -1,6 +1,6 @@
 ---
 title: "The Agent Levels Up, But the Decision Never Changes Hands"
-date: "2026-08-20"
+date: "2026-10-08"
 description: "Grab measured how much analytics work was mechanical, put agents on those steps, and defined four points that never get delegated: metric, premise, causality, decision."
 tags: ["AI agents", "analytics", "autonomy", "decision", "artificial intelligence"]
 thumbnail: "/images/articles/grab-escada-autonomia-analytics/cover.webp"

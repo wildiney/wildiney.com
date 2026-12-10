@@ -1,6 +1,6 @@
 ---
 title: "A IA do dia a dia"
-date: "2026-10-23"
+date: "2026-10-29"
 description: "Norman, Torvalds e Martin definem onde fica a responsabilidade humana no uso da IA. A conversa não é usar ou não, mas onde, quando e como."
 tags: ["regras de uso da IA", "responsabilidade humana", "agentes de IA", "critério de aceite", "produto"]
 thumbnail: "/images/articles/a-ia-do-dia-a-dia/cover.webp"
@@ -18,7 +18,7 @@ Observando esses casos, podemos dizer que a conversa não deve mais ser sobre us
 
 Em produto e design, o profissional define e o agente executa. Times de produto já são donos do enquadramento do problema, que corresponde à origem de Norman, e do critério de aceite, que é o mesmo tipo de restrição que Martin impõe aos agentes. Seguindo o exemplo dessas autoridades, cabe a você decidir em quais processos o seu agente deve atuar, sempre assumindo a responsabilidade pelo retorno, que é a parte que merece ser cobrada.
 
-E se você chegou até aqui pensando: "Pare com isso! A IA é uma bolha!", eu te digo: com certeza! Não é uma questão de se ela vai estourar, mas de quando. Ainda assim, em 2000 estourou a bolha da internet, e hoje ela está mais presente do que nunca no design do dia a dia.
+E se você chegou até aqui pensando: "Pare com isso! A IA é uma bolha!", eu te digo: Com certeza! Não é uma questão de se ela vai estourar, mas de quando. Ainda assim, em 2000 estourou a bolha da internet, e hoje ela está mais presente do que nunca no design do dia a dia.
 
 ---
 

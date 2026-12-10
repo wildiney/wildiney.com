@@ -1,6 +1,6 @@
 ---
 title: "A Alibaba te ouviu"
-date: "2026-09-10"
+date: "2026-09-08"
 description: "Um desenvolvedor descobriu que o AliExpress executava fingerprinting de áudio silencioso em todos os visitantes. O efeito colateral: o grafo de áudio cortava a reprodução Bluetooth."
 tags: ["privacidade", "fingerprinting", "coleta de dados", "decisão", "e-commerce"]
 thumbnail: "/images/articles/alibaba-te-ouviu-audio-fingerprinting/cover.webp"

@@ -1,6 +1,6 @@
 ---
 title: "88% das empresas brasileiras não sabem o retorno financeiro da IA"
-date: "2026-10-22"
+date: "2026-10-27"
 description: "80% das empresas brasileiras usam ou testam IA, mas 88% não sabem o retorno. Só 8% a integram ao ERP, o fator mais decisivo segundo o estudo."
 tags: ["inteligência artificial", "métricas", "retorno financeiro", "ERP", "TOTVS"]
 thumbnail: "/images/articles/ia-retorno-financeiro-totvs-mit-sloan/cover.webp"

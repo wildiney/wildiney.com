@@ -1,6 +1,6 @@
 ---
 title: "El radio de daño de una cuenta con agente"
-date: "2026-09-19"
+date: "2026-09-20"
 description: "Tres investigadores vulneraron el repositorio de OpenAI en 72 horas. El radio de daño de una cuenta con agente es todo lo que está conectado a ella."
 tags: ["agentes de IA", "seguridad", "control de acceso", "decisión", "Codex"]
 thumbnail: "/images/articles/hacktron-openai-claude-raio-de-dano/cover.webp"

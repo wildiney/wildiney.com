@@ -1,6 +1,6 @@
 ---
 title: "The Rise of AI Use at Work"
-date: "2026-02-17"
+date: "2026-02-18"
 description: "Maturity is not about using AI more. It is about knowing where to use it, why to use it, and how much value it actually delivers — without confusing speed with progress."
 tags: ["inteligência artificial", "produtividade", "trabalho", "automação", "habilidades"]
 thumbnail: "/images/articles/aumento-do-uso-de-ia-no-trabalho/cover.webp"

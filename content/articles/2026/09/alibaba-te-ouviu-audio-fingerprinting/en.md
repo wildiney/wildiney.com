@@ -1,6 +1,6 @@
 ---
 title: "Alibaba Was Listening"
-date: "2026-09-10"
+date: "2026-09-08"
 description: "A developer discovered that AliExpress ran silent audio fingerprinting on every visitor. The side effect: the audio graph cut Bluetooth playback."
 tags: ["privacy", "fingerprinting", "data collection", "decision", "e-commerce"]
 thumbnail: "/images/articles/alibaba-te-ouviu-audio-fingerprinting/cover.webp"

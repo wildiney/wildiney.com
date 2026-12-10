@@ -1,6 +1,6 @@
 ---
 title: "25 Years and What AI Does Not Replicate"
-date: "2026-06-24"
+date: "2026-06-25"
 description: "AI compressed the layer of understanding once required to make good design. What is left is occupying the space it has not mapped yet."
 tags: ["ai", "career", "experience", "decision-making", "craft"]
 thumbnail: "/images/articles/25-anos-o-que-ia-nao-replica/cover.webp"

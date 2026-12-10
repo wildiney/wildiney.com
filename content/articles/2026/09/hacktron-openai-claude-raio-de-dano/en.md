@@ -1,6 +1,6 @@
 ---
 title: "The Blast Radius of an Agent Account"
-date: "2026-09-19"
+date: "2026-09-20"
 description: "Three researchers breached OpenAI's internal repository in 72 hours. The blast radius of an agent account is everything connected to it."
 tags: ["AI agents", "security", "access control", "decision-making", "Codex"]
 thumbnail: "/images/articles/hacktron-openai-claude-raio-de-dano/cover.webp"

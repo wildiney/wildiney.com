@@ -1,6 +1,6 @@
 ---
 title: "88% of Brazilian Companies Don't Know the Financial Return on AI"
-date: "2026-10-22"
+date: "2026-10-27"
 description: "80% of Brazilian companies use or test AI, but 88% don't know the return. Only 8% integrate it into their ERP, the most decisive factor according to the study."
 tags: ["artificial intelligence", "metrics", "financial return", "ERP", "TOTVS"]
 thumbnail: "/images/articles/ia-retorno-financeiro-totvs-mit-sloan/cover.webp"

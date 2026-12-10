@@ -1,6 +1,6 @@
 ---
 title: "El dato que sabotea tu decisión de producto"
-date: "2026-08-02"
+date: "2026-08-04"
 description: "El 29% de los empleados admite haber saboteado la estrategia de IA de su empresa. Qué hace esto con tus encuestas de satisfacción y tus pruebas de funcionalidad."
 tags: ["inteligencia artificial", "métricas", "decisión", "liderazgo", "sabotaje"]
 thumbnail: "/images/articles/dado-que-sabota-decisao-produto/cover.webp"

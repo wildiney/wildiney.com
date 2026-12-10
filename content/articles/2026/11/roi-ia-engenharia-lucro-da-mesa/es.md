@@ -1,6 +1,6 @@
 ---
 title: "Mientras hay ganancias, hay tokens"
-date: "2026-10-22"
+date: "2026-11-03"
 description: "Una empresa de trading pasó de US$ 500 mil a US$ 8 millones al mes en IA sin pedir retorno. En las demás, el conteo de pull requests aún no muestra ROI."
 tags: ["ROI de IA", "métricas", "pull request", "ingeniería de software", "estrategia de producto"]
 thumbnail: "/images/articles/roi-ia-engenharia-lucro-da-mesa/cover.webp"

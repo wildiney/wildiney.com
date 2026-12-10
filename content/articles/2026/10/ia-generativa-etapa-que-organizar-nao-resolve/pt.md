@@ -1,6 +1,6 @@
 ---
 title: "A etapa que organizar melhor não é suficiente"
-date: "2026-10-15"
+date: "2026-10-20"
 description: "A Renner usa IA para fotografar produtos infantis. Pela teoria das restrições, só vale investir em IA na etapa em que organizar melhor já não resolve."
 tags: ["IA generativa", "teoria das restrições", "estratégia de produto", "e-commerce", "Renner"]
 thumbnail: "/images/articles/ia-generativa-etapa-que-organizar-nao-resolve/cover.webp"
