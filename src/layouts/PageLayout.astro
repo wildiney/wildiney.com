@@ -10,6 +10,7 @@ interface Props {
   locale?: Locale
   noindex?: boolean
   ogImage?: string
+  articleDate?: string
   structuredData?: Record<string, unknown> | Record<string, unknown>[]
 }
 
@@ -19,11 +20,12 @@ const {
   locale = 'pt',
   noindex = false,
   ogImage,
+  articleDate,
   structuredData,
 } = Astro.props
 ---
 
-<BaseLayout title={title} description={description} locale={locale} noindex={noindex} ogImage={ogImage} structuredData={structuredData}>
+<BaseLayout title={title} description={description} locale={locale} noindex={noindex} ogImage={ogImage} articleDate={articleDate} structuredData={structuredData}>
   <Header locale={locale} />
   <main id="main-content" class="pt-16">
     <slot />
